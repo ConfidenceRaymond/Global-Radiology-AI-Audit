@@ -1,0 +1,102 @@
+N=1262
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:               J3_Score   R-squared:                       0.399
+Model:                            OLS   Adj. R-squared:                  0.361
+Method:                 Least Squares   F-statistic:                     10.51
+Date:                Wed, 23 Dec 2026   Prob (F-statistic):           4.35e-87
+Time:                        09:29:21   Log-Likelihood:                -2150.2
+No. Observations:                1262   AIC:                             4452.
+Df Residuals:                    1186   BIC:                             4843.
+Df Model:                          75                                         
+Covariance Type:            nonrobust                                         
+========================================================================================================================================
+                                                                           coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                             -122.3639     34.135     -3.585      0.000    -189.335     -55.393
+C(Pathway)[T.De Novo]                                                    0.8027      0.461      1.740      0.082      -0.102       1.708
+C(Pathway)[T.PMA]                                                       -0.7971      0.592     -1.346      0.179      -1.959       0.365
+C(Primary_Modality)[T.2D/3D imaging]                                     1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.C-arm fluoroscopy]                                -1.3892      1.941     -0.716      0.474      -5.197       2.418
+C(Primary_Modality)[T.CBCT]                                              2.4310      1.456      1.670      0.095      -0.425       5.287
+C(Primary_Modality)[T.CCTA]                                              3.8473      1.680      2.290      0.022       0.552       7.143
+C(Primary_Modality)[T.CR / DR radiography]                               1.9162      1.942      0.987      0.324      -1.894       5.727
+C(Primary_Modality)[T.CT]                                                2.7320      1.374      1.988      0.047       0.035       5.429
+C(Primary_Modality)[T.CT and MR]                                         3.3473      1.680      1.993      0.047       0.052       6.643
+C(Primary_Modality)[T.CT and MRI]                                        2.3587      1.503      1.569      0.117      -0.591       5.308
+C(Primary_Modality)[T.CT and fluoroscopy]                                1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.CT and synthetic CT]                               2.6108      1.941      1.345      0.179      -1.197       6.418
+C(Primary_Modality)[T.CT angiography]                                    4.0000      1.940      2.062      0.039       0.195       7.805
+C(Primary_Modality)[T.CT simulation]                                    -1.3892      1.941     -0.716      0.474      -5.197       2.418
+C(Primary_Modality)[T.CT, MRI]                                           4.6946      1.940      2.420      0.016       0.889       8.501
+C(Primary_Modality)[T.CT, MRI, PET]                                      4.0000      1.940      2.062      0.039       0.195       7.805
+C(Primary_Modality)[T.CT, sCT and CTA]                                   1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.CT/CTA]                                            1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.CT/MR]                                             4.0000      1.940      2.062      0.039       0.195       7.805
+C(Primary_Modality)[T.CT/MRI]                                            3.3473      1.533      2.183      0.029       0.339       6.356
+C(Primary_Modality)[T.CT; MRI]                                           4.1791      1.940      2.154      0.031       0.372       7.986
+C(Primary_Modality)[T.CTA]                                               4.2315      1.584      2.672      0.008       1.124       7.339
+C(Primary_Modality)[T.CTA and MRA]                                       4.0000      1.940      2.062      0.039       0.195       7.805
+C(Primary_Modality)[T.CTA/MRI]                                           5.3892      1.941      2.777      0.006       1.582       9.197
+C(Primary_Modality)[T.CTA/mCTA]                                          1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.Chest radiography]                                 3.3054      1.940      1.704      0.089      -0.501       7.111
+C(Primary_Modality)[T.DBT]                                               2.5801      1.409      1.831      0.067      -0.184       5.344
+C(Primary_Modality)[T.DBT mammography]                                   4.0000      1.940      2.062      0.039       0.195       7.805
+C(Primary_Modality)[T.Dental radiography]                                1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.FFDM/DBT]                                         -1.3892      1.941     -0.716      0.474      -5.197       2.418
+C(Primary_Modality)[T.Fluoroscopy]                                       2.0208      1.412      1.431      0.153      -0.750       4.792
+C(Primary_Modality)[T.Low-dose chest CT]                                 2.6108      1.941      1.345      0.179      -1.197       6.418
+C(Primary_Modality)[T.MRI]                                               2.2684      1.375      1.649      0.099      -0.430       4.967
+C(Primary_Modality)[T.MRI and PET]                                       3.3054      1.940      1.704      0.089      -0.501       7.111
+C(Primary_Modality)[T.MRI for AI; integrated PET/MR]                     1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.MRI/PET]                                           3.3054      1.940      1.704      0.089      -0.501       7.111
+C(Primary_Modality)[T.Mammography]                                       2.7850      1.393      1.999      0.046       0.052       5.518
+C(Primary_Modality)[T.Mammography (FFDM/DBT)]                        -3.318e-14      1.940  -1.71e-14      1.000      -3.805       3.805
+C(Primary_Modality)[T.Mammography (digital breast tomosynthesis)]        0.6705      1.941      0.345      0.730      -3.138       4.479
+C(Primary_Modality)[T.Multi-modality]                                    1.9635      1.390      1.413      0.158      -0.763       4.690
+C(Primary_Modality)[T.Multi-modality (CBCT and digital impressions)]     4.0000      1.940      2.062      0.039       0.195       7.805
+C(Primary_Modality)[T.Multi-modality (CT and MRI)]                       1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.Multi-modality (CT, C-arm CT, MRI)]                1.5086      1.941      0.777      0.437      -2.299       5.316
+C(Primary_Modality)[T.Multi-modality (CT, CBCT, MRI)]                    1.6878      1.942      0.869      0.385      -2.122       5.497
+C(Primary_Modality)[T.Multi-modality (CT, MRI)]                          0.2388      1.941      0.123      0.902      -3.569       4.047
+C(Primary_Modality)[T.Multi-modality (CT, PET, MRI)]                     1.7773      1.683      1.056      0.291      -1.525       5.080
+C(Primary_Modality)[T.Multi-modality (CT, PET, PET/CT, MRI, CBCT)]       1.7475      1.683      1.038      0.299      -1.554       5.049
+C(Primary_Modality)[T.Multi-modality (CT; MRI)]                          1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.Multi-modality (Mammography; DBT)]                 1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.NR]                                                0.8737      1.681      0.520      0.603      -2.423       4.171
+C(Primary_Modality)[T.Noncontrast CT]                                    1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.Nuclear medicine (planar, SPECT and PET)]          1.7475      1.942      0.900      0.368      -2.063       5.558
+C(Primary_Modality)[T.Nuclear medicine and CT]                           1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.Other]                                             1.8630      1.390      1.340      0.181      -0.865       4.591
+C(Primary_Modality)[T.Other (PET)]                                       3.7475      1.942      1.929      0.054      -0.063       7.558
+C(Primary_Modality)[T.Other (intravascular OCT)]                         1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.PET]                                               1.5684      1.681      0.933      0.351      -1.730       4.867
+C(Primary_Modality)[T.PET, SPECT, CT and MRI]                            1.0000      1.940      0.516      0.606      -2.805       4.805
+C(Primary_Modality)[T.PET/CT]                                            1.7705      1.396      1.268      0.205      -0.968       4.509
+C(Primary_Modality)[T.PET/CT and PET/MR]                                 4.0000      1.940      2.062      0.039       0.195       7.805
+C(Primary_Modality)[T.Photon-counting CT]                                2.3892      1.941      1.231      0.219      -1.418       6.197
+C(Primary_Modality)[T.Radiographic imaging]                              1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.Radiography]                                       2.4351      1.584      1.538      0.124      -0.672       5.542
+C(Primary_Modality)[T.Radiotherapy planning]                             1.4489      1.941      0.747      0.455      -2.358       5.256
+C(Primary_Modality)[T.SPECT]                                             2.0850      1.534      1.359      0.174      -0.926       5.096
+C(Primary_Modality)[T.SPECT/CT, SPECT for AI]                            1.6946      1.940      0.874      0.383      -2.111       5.501
+C(Primary_Modality)[T.TEE]                                               1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.Ultrasound]                                        1.8754      1.375      1.364      0.173      -0.823       4.573
+C(Primary_Modality)[T.X-ray]                                             2.1751      1.377      1.579      0.115      -0.527       4.878
+C(Primary_Modality)[T.X-ray and fluoroscopy]                             1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.X-ray and ultrasound]                              2.3892      1.941      1.231      0.219      -1.418       6.197
+C(Primary_Modality)[T.X-ray angiography for AI; multimodal PACS]         1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.kV CBCT for AI; image-guided radiotherapy]         3.3892      1.941      1.746      0.081      -0.418       7.197
+Published_Year                                                           0.0597      0.017      3.545      0.000       0.027       0.093
+J2_Score                                                                 0.6946      0.033     21.163      0.000       0.630       0.759
+==============================================================================
+Omnibus:                       56.035   Durbin-Watson:                   2.006
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               62.460
+Skew:                           0.537   Prob(JB):                     2.73e-14
+Kurtosis:                       3.181   Cond. No.                     1.79e+06
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.79e+06. This might indicate that there are
+strong multicollinearity or other numerical problems.

@@ -1,0 +1,14 @@
+cartopy==0.26.0
+matplotlib==3.10.8
+nbformat==5.11.1
+networkx==3.7
+numpy==2.3.5
+openpyxl==3.1.5
+pandas==2.2.3
+pillow==13.0.0
+plotly==7.2.0
+pycountry==26.2.16
+scipy==1.17.0
+shapely==2.2.0
+squarify==0.4.5
+statsmodels==0.15.0

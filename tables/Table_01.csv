@@ -1,0 +1,25 @@
+﻿Domain and measure,"FDA-authorized radiology AI submissions (N=1,265)",Public radiology datasets (N=331)
+Primary sourcing hubs,"United States applicant/HQ country: 436/1,265 (34.5%). Country identified for 1,063/1,265 (84.0%).","United States: 25.1% (83/331)
+China: 17.2% (57/331)
+Other nations only: 43.8% (145/331)
+No named country: 15.1% (50/331), including country not reported in 9.7% (32/331)"
+Geopolitical concentration metric,"Gini across identified applicant/HQ countries: 0.723. Validation-country mention HHI: 4,081.","Dataset country-mention HHI: 1,087 across 50 named countries, led by the United States and China."
+Cross-border sourcing architecture,"Multicountry validation documented in 102/1,265 (8.1%). A validation country was identifiable for 381/1,265 (30.1%).","Single-country datasets: 75.5% (250/331)
+Multi-national datasets: 13.9% (46/331)
+Single institution/center: 40.5% (134/331)"
+Patient/Participant age reporting,"Training: 54/1,265 (4.3%). Validation: 491/1,265 (38.8%).","Explicitly reported: 32.3% (107/331)
+Not reported: 62.5% (207/331)
+Removed/de-identified: 5.1% (17/331)"
+Patient/Participant sex/gender reporting,"Training: 48/1,265 (3.8%). Validation: 452/1,265 (35.7%).","Explicitly reported: 29.0% (96/331)
+Not reported: 66.2% (219/331)
+Removed/de-identified: 4.8% (16/331)"
+Patient/Participant race/ethnicity reporting,"Training: 13/1,265 (1.0%). Validation: 162/1,265 (12.8%).","Explicitly reported: 7.3% (24/331)
+Not reported: 90.3% (299/331)
+Removed/de-identified: 2.4% (8/331)"
+Clinical parameters (BMI and prevalence),"Validation BMI: 105/1,265 (8.3%). Validation prevalence: 343/1,265 (27.1%).",BMI summarized in 1/331 (0.3%) datasets.
+Hardware vendor disclosure rate,"Manufacturer reporting documented for 549/1,265 (43.4%). Count usable for 510. Median 3 (IQR 1–4).","Manufacturer named: 34.4% (114/331)
+No manufacturer named: 65.6% (217/331)"
+Multi-vendor validation footprint,"J3 ≥3 in 374/1,262 (29.6%) scored submissions.","Two or more manufacturers named: 16.6% (55/331)
+Single manufacturer named: 16.6% (55/331)
+Vendor scope unrecorded: 66.8% (221/331)"
+Acquisition parameter visibility,Modality-specific acquisition parameter reporting is shown in eTable 4.,At least one quantitative acquisition parameter reported: 24.8% (82/331).

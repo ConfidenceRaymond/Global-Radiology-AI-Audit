@@ -1,0 +1,8 @@
+﻿Pillar,Indicator,Observed value,Proposed investment
+1,Demographic fields unreported,"0.879 (n=1,265)",Minimum field-level reporting and public dataset documentation
+2,J3 below the multi-vendor threshold,"0.704 (n=1,262)",Physics-aware scanner and protocol validation
+3,Four-site validation not documented,"0.868 (n=1,265)",Infrastructure for multi-site validation
+4,Multicountry validation undocumented,"0.919 (n=1,265)",Federated cross-border evaluation
+5,Applicant/HQ country Gini,0.723 (known countries),Regional training in calibration and bias auditing
+6,PCCP not documented as authorized,"0.952 (n=1,261)",Risk-based monitoring and change control
+7,Mean normalized GET deficit,"0.769 (n=1,262)",Track evidence gaps over time

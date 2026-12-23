@@ -1,0 +1,13 @@
+fit,term,coefficient
+fit,Intercept,-0.3582752271561246
+fit,C(Pathway)[T.Other (pooled)],0.198372881063258
+fit,C(Primary_Modality)[T.MRI],0.3631475991994128
+fit,C(Primary_Modality)[T.Other (pooled)],-0.31889191572936704
+fit,C(Primary_Modality)[T.Ultrasound],-1.430237299749784
+fit,C(Primary_Modality)[T.X-ray],1.0055108553736807
+fit,C(Primary_Body_Region)[T.Breast],0.22016173680553916
+fit,C(Primary_Body_Region)[T.Cardiovascular],0.16377171061736961
+fit,C(Primary_Body_Region)[T.Chest/Thorax],0.08578731145292844
+fit,C(Primary_Body_Region)[T.Head/Brain],0.3417358054335428
+fit,C(Primary_Body_Region)[T.Other (pooled)],-0.10373629189073436
+fit,Year,0.37298592055482777

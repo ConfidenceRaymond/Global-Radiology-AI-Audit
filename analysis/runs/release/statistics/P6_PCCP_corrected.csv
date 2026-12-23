@@ -1,0 +1,5 @@
+model,outcome,term,n,events,parameters,odds_ratio,ci_low,ci_high,p,method,max_abs_adjusted_score,formula
+P6_PCCP,Has_PCCP,Year,1258,60,13,1.957839031477185,1.5481504953217542,2.5742042842785646,3.1728092030183394e-11,Firth with profile penalized-likelihood 95% CI,4.209032305468874e-07,Has_PCCP ~ Year + C(Pathway) + C(Primary_Modality) + J4_Composite_Score
+P6_PCCP,Has_PCCP,J4_Composite_Score,1258,60,13,1.0714768689872738,0.9953657373740171,1.1545796683651226,0.06630025692400633,Firth with profile penalized-likelihood 95% CI,4.209032305468874e-07,Has_PCCP ~ Year + C(Pathway) + C(Primary_Modality) + J4_Composite_Score
+P6_PCCP_2023_2026,Has_PCCP,Year,795,59,3,2.125701490914667,1.586200655024325,2.9277562463576916,9.532734047716982e-08,Firth with profile penalized-likelihood 95% CI,8.392044215099759e-08,Has_PCCP ~ Year + J4_Composite_Score
+P6_PCCP_2023_2026,Has_PCCP,J4_Composite_Score,795,59,3,1.080974139203493,1.0061578459773026,1.1629257078349877,0.03333144371414517,Firth with profile penalized-likelihood 95% CI,8.392044215099759e-08,Has_PCCP ~ Year + J4_Composite_Score

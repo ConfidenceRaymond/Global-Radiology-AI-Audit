@@ -1,0 +1,33 @@
+﻿Section,Item,STROBE recommendation (abridged),"How it was addressed, and where"
+Title and abstract,1a,Indicate the design in the title or abstract,"Abstract, Methods: “two cross-sectional document audits”"
+,1b,"Informative, balanced summary",Abstract
+Introduction: background,2,Scientific background and rationale,"Introduction, paragraphs 1–3"
+Objectives,3,Objectives and prespecified questions,"Introduction, final paragraph"
+Methods: study design,4,Key elements of design,"Methods, Study Design; Figure 1"
+Setting,5,"Settings, locations, relevant dates","Methods: FDA list accessed December 14, 2026; decisions July 2001 to September 29, 2026; dataset searches completed December 14, 2026"
+Participants,6a,"Eligibility criteria and sources (here: documents, not people)",Methods; Appendix I Section B; Appendix II Sections B and H
+Variables,7,"Define outcomes, exposures and covariates",Methods; Appendix I Sections E–I; Appendix II Sections D and F (reporting completeness of each field is the outcome)
+Data sources/measurement,8,Sources of data and methods of assessment,"Methods: Elicit first pass, single-reviewer verification of every field; Appendices I–II"
+Bias,9,Efforts to address potential sources of bias,"Methods (a priori variable selection, pilot of about 50 records, conservative coding); Limitations"
+Study size,10,How the study size was arrived at,Methods: complete enumeration of eligible FDA records and of eligible public datasets
+Quantitative variables,11,How quantitative variables were handled,"Methods: GET bands, four-site threshold, representativeness bands"
+Statistical methods,12a,"Statistical methods, including confounding control","Methods: Wilson intervals, HHI, Shannon index, Gini coefficient, Firth logistic regression"
+,12b,Subgroups and interactions,Methods; eTable 4; Figures 2–6
+,12c,Missing data,Methods: unascertainable values kept as unknown; denominators stated
+,12d,Sampling strategy,"Not applicable: complete enumeration, no sampling"
+,12e,Sensitivity analyses,Methods and Results: alternative GET weightings
+Results: participants,13a,Numbers at each stage,Results; Figure 1; Appendix II Section H (review flow)
+,13b,Reasons for non-participation,"Methods (13 excluded, 15 unresolved FDA records); Appendix II Section H"
+,13c,Flow diagram,Figure 1; Figure A2.1
+Descriptive data,14a,Characteristics of study units,"Results, Sample Characteristics; Table 1"
+,14b,Missing data for each variable,Results and Table 1 (denominators shown for each measure)
+Outcome data,15,Numbers of outcome events or summary measures,Results; Table 1; Figures 2–7
+Main results,16a,Unadjusted and adjusted estimates with precision,Results; eTable 3 (Firth models with 95% CI)
+,16b,Category boundaries for continuous variables,Methods (GET and representativeness bands)
+,16c,Relative to absolute risk,Not applicable
+Other analyses,17,"Subgroup, interaction and sensitivity analyses",Results; eTable 4; eFigures 1–3
+Discussion: key results,18,Summarize key results,"Discussion, first paragraph"
+Limitations,19,"Limitations, including bias and imprecision",Limitations
+Interpretation,20,Cautious overall interpretation,Discussion; Conclusion
+Generalizability,21,External validity,Discussion; Limitations (public records only; FDA list as of December 2026)
+Other information: funding,22,Funding and role of funders,Title page / submission form

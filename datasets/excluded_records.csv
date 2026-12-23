@@ -1,0 +1,127 @@
+ID,Dataset,Stage,Reason,Link
+EX001,"""Brain tumor"" record (Oct 15)",Screening,Placeholder text,https://data.mendeley.com/datasets/w24ycgvcby
+EX002,"""image"" (150 CT slices)",Screening,Insufficient documentation,
+EX003,3D knee MRI cartilage (OAI),Screening,Derived from OAI,https://data.mendeley.com/datasets/py8tp69jjh
+EX004,3D Knee MRI Cartilage Segmentation,Screening,Derived: OAI images,
+EX005,AAA 4D-CTA + Biomechanics (20 patients),Screening,Below size threshold (20),https://zenodo.org/records/19182978
+EX006,ACTA-DIRECT,Screening,"Extracted teeth, ex vivo",
+EX007,Anonymised CT/CTA case report,Screening,Single patient,
+EX008,AugCXR,Screening,Augmented derivative,
+EX009,BI-RADS 4a report mining,Screening,Aggregate statistics only,
+EX010,Blurred CXR (simulated),Screening,Simulated,https://data.mendeley.com/datasets/pjxpzkhbf7
+EX011,Brain MRI Clinical Protocol Motion Dataset,Screening,Below size threshold (22),https://doi.org/10.1038/s41597-026-07144-z
+EX012,"Brain Tumor MRI (7,023)",Screening,Same count as a known public 4-class set,https://data.mendeley.com/datasets/b4jzyz8wss
+EX013,"Brain Tumor MRI 7,023 (Mendeley)",Screening,Derived: known Kaggle compilation,
+EX014,Brain tumour MRI for federated learning,Screening,Only author affiliation (Daffodil Intl Univ) given; no collection site; layout matches public 4-class sets.,https://data.mendeley.com/datasets/x69nzw9zzw
+EX015,BrainTRACE,Screening,Derived: VQA on MR-RATE,https://huggingface.co/datasets/lanqz7766/BrainTRACE
+EX016,BreastCancerDataset (microwave phantoms),Screening,Phantoms,
+EX017,Canine/feline thoracic radiographs,Screening,Not human,
+EX018,CBCT-IQ,Screening,Phantom,https://zenodo.org/records/20124496
+EX019,CH-MID,Screening,Curated + synthetic DNA,
+EX020,"Chest CT radiomics, healthy adults (Ukraine)",Screening,Radiomic features; check whether images included; before window,https://data.mendeley.com/datasets/8mdb9xfbnx/1
+EX021,Chest X-ray dataset for lung segmentation,Screening,"Derived: Darwin, Montgomery, Shenzhen",
+EX022,CheXmask-U,Screening,Derived: annotations on existing CXR sets,https://physionet.org/content/chexmask-u/1.0.0/
+EX023,CMB-GEC,Screening,Below size threshold (~12 subjects),https://www.cancerimagingarchive.net/collection/cmb-gec/
+EX024,CMB-OV,Screening,Below size threshold (19 subjects),https://www.cancerimagingarchive.net/collection/cmb-ov/
+EX025,Compressed bCT Breast Phantoms,Screening,Digital phantoms,https://zenodo.org/records/18617629
+EX026,CONFLUX Chest-CT,Screening,Synthetic CT,https://huggingface.co/datasets/gevaertlab/conflux-chest-ct
+EX027,CPTAC-STAD,Screening,Below size threshold (20 radiology subjects),https://www.cancerimagingarchive.net/collection/cptac-stad/
+EX028,CT morphometric foramen magnum (Nigeria),Screening,"Measurements only, no images",
+EX029,CT-RATE-Refined,Screening,Derived: labels on CT-RATE,https://huggingface.co/datasets/YYama0/CT-RATE-Refined
+EX030,CT-SpatialVQA,Screening,Derived: VQA on CT-RATE,https://huggingface.co/datasets/Mashrafi2827/CT-SpatialVQA
+EX031,CT2XR Projections,Screening,Synthetic projections from CT-RATE,https://huggingface.co/datasets/qureaiorg/ct2xr-projections
+EX032,CTSpinoPelvic1K,Screening,Derived: labels on TCIA CT Colonography,https://huggingface.co/datasets/OpenSpineConsortium/CTSpinoPelvic1K
+EX033,"CXR 5-class lung disease (18,033)",Screening,Source not stated.,https://data.mendeley.com/datasets/4v8vm4rv3y
+EX034,CXR lung segmentation (Darwin/Montgomery/Shenzhen),Screening,Compiled; v1 2022,https://data.mendeley.com/datasets/8gf9vpkhgy
+EX035,DeepTumorVQA v2,Screening,Derived: VQA benchmark,https://huggingface.co/datasets/tumor-vqa/DeepTumorVQA_2.0
+EX036,"Dental panoramic, Sylhet (May 9)",Screening,Before window; smartphone photos of films,
+EX037,"Dental photo datasets (catalogue, 19 records)",Screening,"Photographs, video, 3D scans or histology, not radiology",
+EX038,Dental Radiography (Kaggle),Screening,No descriptor; likely re-upload,
+EX039,DentUnity,Screening,Compiled from other public sets,
+EX040,Dual-labeled panoramic set (Kaggle),Screening,"Unknown origin, no descriptor",
+EX041,Dynamic Volumetric MRI Validation (Thigh),Screening,Below size threshold (9),https://doi.org/10.5281/zenodo.21194933
+EX042,EAY131-Tumor-Annotations,Screening,Derived: annotations on EAY131,https://www.cancerimagingarchive.net/analysis-result/eay131-tumor-annotations/
+EX043,Endometriosis ultrasound benchmark,Screening,"Released 2026-12-18, after window",
+EX044,Epic Chittagong CXR v6,Screening,Curated derivative of v5,
+EX045,EyeD2026 augmented,Screening,Augmented version,https://data.mendeley.com/datasets/8j8zypf3db
+EX046,FLARE26-MLLM-3D,Screening,Derived from earlier public CT sets.,
+EX047,FleXray Data,Screening,Derived: redistributed existing datasets,https://huggingface.co/datasets/VictorButoi/flexray-data
+EX048,FOMO260K,Screening,Derived: aggregates 910 public sources,
+EX049,GPC3-labelled microbubbles,Screening,Animal model,
+EX050,Harmonized multi-modal corpus (Mendeley),Screening,Derived: five public sets,
+EX051,Harmonized multi-modal imaging corpus,Screening,"Derived: ChestX-ray14, DeepLesion, BraTS-Africa, LIDC, OpenBHB",https://data.mendeley.com/datasets/6m4kb3vffg/2
+EX052,HCAI-DTx (IEEE),Screening,Simulated data,
+EX053,Heterogeneous medical-image dataset (ResNet-18),Screening,Compiled from public sets,https://data.mendeley.com/datasets/c5gpgfdh2w
+EX054,Human Bone Fractures (Mendeley),Screening,Source not stated.,
+EX055,Hybrid DL lung nodule data,Screening,No image provenance,https://data.mendeley.com/datasets/8cwjcy7k34
+EX056,IEEE Brain Tumor Segmentation / Automated Brain Tumor Detection,Screening,"Method pages, no new data",
+EX057,Impacted third molars (Pell-Gregory),Screening,Measurements only,https://data.mendeley.com/datasets/dys7t7n7hh
+EX058,InReDD-PAN924-Ext-BoneLoss-769,Screening,Derived: extension of InReDD,https://physionet.org/content/inredd-pan924-ext-boneloss-769/1.0.0/
+EX059,IQ-OTH/NCCD patient-level,Screening,Derived from IQ-OTH/NCCD,https://data.mendeley.com/datasets/dhzdww85gy
+EX060,iTrialSpace Lung,Screening,Synthetic CT,https://huggingface.co/datasets/TusharLab/iTrialSpace_Lung
+EX061,JU-TBv1,Screening,"55,336 CXRs curated without single-site provenance; likely compiled from public TB sets.",
+EX062,Kidney CT cystic vs non-cystic,Screening,Only author affiliation (Univ. of Halabja) given; no collection site.,
+EX063,Kidney Stone Dataset (KidneyStoneNet),Screening,Built on a public CT set,https://data.mendeley.com/datasets/thrgwvhfy2
+EX064,KneeAI Reproducibility Package,Screening,Reproducibility package,
+EX065,Label-conflict CXR curation,Screening,Derived,https://data.mendeley.com/datasets/wndbd5r26y
+EX066,Lingshu Medical Training Data,Screening,Derived: MLLM training corpus,https://huggingface.co/datasets/lingshu-medical-mllm/lingshu_training_data_medical_domain
+EX067,Lumbar canal quantification (Saudi),Screening,Measurements only,https://data.mendeley.com/datasets/bjthp3bp72
+EX068,LumbarSR,Screening,Ex vivo specimens,https://zenodo.org/records/19404387
+EX069,Lung cancer CT for federated learning,Screening,Only author affiliation given; layout matches IQ-OTH/NCCD.,
+EX070,LungLocAI-3D,Screening,Derived from LUNA16/LIDC,
+EX071,Lunguage,Screening,Derived: report annotations on MIMIC-CXR,https://physionet.org/content/lunguage/1.0.0/
+EX072,MAMA-MIAAI,Screening,Derived: extension of MAMA-MIA,https://physionet.org/content/mama-miaai-herewegoagain/1.0.0/
+EX073,MAMA-SYNTH 2026,Screening,Training data derived from MAMA-MIA,
+EX074,"Mammogram dataset, Polokwane",Screening,Same record as DS175 (Polokwane mammograms),
+EX075,MedForge-90K,Screening,Derived/synthetic deepfake benchmark,https://huggingface.co/datasets/RichardChenZH/MedForge-90K
+EX076,Medical Image Dataset for GHBR,Screening,Derived from Br35H,
+EX077,MedLayBench-V,Screening,Derived: ROCOv2 images,https://huggingface.co/datasets/hanjang/MedLayBench-V
+EX078,MedRCube,Screening,Derived: VQA from 36 source datasets,https://huggingface.co/datasets/Flmc/MedRCube
+EX079,MedReCo-DB,Screening,Derived: annotation release,https://huggingface.co/datasets/timeseed/MedReCo-DB
+EX080,MedSynthDetect,Screening,Synthetic + re-used public images,https://data.mendeley.com/datasets/3vjbk4rw2x
+EX081,MedThinkVQA,Screening,Derived: Eurorad teaching cases,https://huggingface.co/datasets/bio-nlp-umass/MedThinkVQA
+EX082,MedVIGIL,Screening,Derived: VQA-RAD/SLAKE/ROCO,https://huggingface.co/datasets/jhq0709/MedVIGIL
+EX083,Merlin Plus,Screening,Derived: new masks on existing Merlin CT,https://github.com/MrGiovanni/MerlinPlus
+EX084,MISTIE III Brain Segmentation,Screening,Below size threshold (10),https://physionet.org/content/mistie-iii-brain-segmentation/
+EX085,MRI-PairedField,Screening,Assembled from public sets.,
+EX086,Multi-b-value Test-Retest dMRI (OpenNeuro ds008695),Screening,Below size threshold (11),https://openneuro.org/datasets/ds008695
+EX087,Multi-class X-ray body-part images,Screening,Only author affiliation / not stated.,https://data.mendeley.com/datasets/dpzwsncw97
+EX088,Multi-clinic dental OPG dataset,Screening,Duplicate of DS195 (MOPG-7: same four centres and ethics approval),https://data.mendeley.com/datasets/24wytrvtcz/1
+EX089,Multi-encode fusion medical images,Screening,Curated from mixed sources,https://data.mendeley.com/datasets/zrgdxw75bm
+EX090,Neck radiography for laryngotracheal stenosis,Screening,Study records; no images described,https://data.mendeley.com/datasets/yspgxpf9h8
+EX091,NeuroBench (mlinslab),Screening,Compiled benchmark: Michigan held-out studies + 24 public datasets; release of Michigan images not confirmed (arXiv 2611.15094).,
+EX092,NeuroMRI / BrainDx-10,Screening,Derived: compiled from three Kaggle datasets,
+EX093,Open-Access Multi-Disease Medical Image Dataset (IEEE),Screening,Likely compiled from public sets,
+EX094,OpenBrain,Screening,Already in the 179 (aggregated from OpenNeuro),https://huggingface.co/datasets/lanqz7766/OpenBrain
+EX095,Parathyroid ultrasound localisation,Screening,"Records only, no images",
+EX096,PASD placenta accreta MRI,Screening,Public but origin not stated.,
+EX097,PatchChestCT,Screening,Derived: labels on CT-RATE scans,
+EX098,PelviSet,Screening,Derived: unifies four public DDH datasets,https://doi.org/10.5281/zenodo.20615290
+EX099,Perle AI Multimodal CT Radiology Reports,Screening,Below size threshold (10),https://huggingface.co/datasets/Perle-ai/multimodal-ct-radiology-reports
+EX100,PETWB-REP,Screening,Already in the 179,https://zenodo.org/records/18670487
+EX101,RadGenome-Anatomy,Screening,Synthetic projections from CT-RATE,https://huggingface.co/datasets/EvidenceAIResearch/radgenome-anatomy
+EX102,RadM-Bench,Screening,Derived: teaching cases,https://huggingface.co/datasets/Elizabeth123/RadM-Bench
+EX103,RadRepro CBCT,Screening,Phantom,https://zenodo.org/records/18401318
+EX104,RadThinking,Screening,Derived VQA; before window,
+EX105,REVEAL-CXR,Screening,Relabelled MIDRC images (derived from an existing collection),
+EX106,ReXGroundingCT,Screening,Scans are from CT-RATE (arXiv 2507.22030); first released 2025.,
+EX107,SLE rs-fMRI/DTI ROI dataset,Screening,"Derived ROI matrices only, no images",
+EX108,Synthetic Multimodal Lung Imaging (IEEE),Screening,Synthetic,
+EX109,TAM-ARa Phantom CT/CBCT,Screening,Phantom,https://zenodo.org/records/18927128
+EX110,TB-300 chest radiography severity,Screening,Re-uses public TB sets.,https://ieee-dataport.org/documents/tb-300-chest-radiography-dataset-radiographic-8-levels-severity-annotation
+EX111,TK_Tooth_Number_Code,Screening,No descriptor; cropped teeth,
+EX112,ULMShare mouse ultrasound,Screening,Not human,
+EX113,UNPHU radiolucent jaw lesions (Dominican Republic),Screening,Prevalence records; no images described.,https://data.mendeley.com/datasets/s6r8sx3j2h/1
+EX114,Utah Tibiotalar Arthrodesis (foot/ankle CT),Screening,Below size threshold (10),https://hive.utah.edu/records/fmfxm-02c03
+EX115,v7labs panoramic dental,Screening,No descriptor,
+EX116,Visible Human 3D Bone Models,Screening,Ex vivo (2 subjects),https://huggingface.co/datasets/BoneHub/visible-human-3d-models
+EX117,Vitamin deficiency & retinal images,Screening,Mixed sources,https://data.mendeley.com/datasets/fkw4rbxj8x
+EX118,VSD Lower Extremities Seg,Screening,Post-mortem / ex vivo,https://huggingface.co/datasets/BoneHub/vsd-lower-extremities-seg
+EX119,HECKTOR,Verification,Same dataset as DS138 (HECKTOR; 2025 descriptor of the expanded challenge data). Kept one record per dataset.,
+EX120,mBRSET,Verification,Duplicate of DS178 (mBRSET; 2025 descriptor of the same dataset).,
+EX121,Messidor-2,Verification,Messidor-2: contains the Messidor images (DS184) plus new ones. Removed as overlapping.,
+EX122,mmc1,Verification,"Named ""mmc1"": the Lancet Digital Health supplement of FLARE22. Same 53 institutions, 7 annotators and licences as DS130 (FLARE22).",
+EX123,Not a medical imaging dataset,Verification,Not a medical imaging dataset (molecular dynamics paper).,
+EX124,PadChest-GR,Verification,PadChest-GR: re-annotated subset of PadChest (DS220). Removed.,
+EX125,RATIC,Verification,"Duplicate of DS263 (RATIC, same paper).",
+EX126,Regensburg Pediatric Appendicitis Dataset,Verification,Duplicate of DS266 (Regensburg Pediatric Appendicitis; dataset record of the same paper).,

@@ -1,0 +1,10 @@
+﻿Outcome,Contrast,N,Events,Adjusted OR (95% CI),Nominal P,Use
+Explicit training-demographic reporting,Decision year,"1,265",53,1.239 (1.065–1.471),0.00423,Exploratory
+At least four validation sites,Decision year,247,167,1.452 (1.243–1.721),9.7e-07,Exploratory
+Documented PCCP authorization,Decision year,"1,258",60,1.958 (1.548–2.574),3.17e-11,Exploratory
+Documented PCCP authorization,GET point,"1,258",60,1.071 (0.995–1.155),0.0663,Supplement only
+"Documented PCCP authorization, 2023–2026",Decision year,795,59,2.126 (1.586–2.928),9.53e-08,Sensitivity only
+"Documented PCCP authorization, 2023–2026",GET point,795,59,1.081 (1.006–1.163),0.0333,Sensitivity only
+Moderate or high GET vs low GET,Decision year,"1,262",411,1.421 (1.331–1.523),3.67e-31,Exploratory
+High GET vs low or moderate GET,Decision year,"1,262",35,1.361 (1.132–1.687),0.000533,Exploratory
+Common odds across GET bands,Decision year,"1,262",—,1.425 (1.333–1.524),3.58e-25,Diagnostic only

@@ -1,0 +1,332 @@
+ID,Dataset,geo,demo,scanner,labels,docs,total,band
+DS001,3D-EUS-PAF endoanal ultrasound,1,0,0,1,0,2,poor
+DS002,Aariz cephalometric dataset,0,1,1,1,2,5,poor
+DS003,ABCD Study,2,1,4,0,4,11,moderate
+DS004,AbdomenCT-1K,3,0,5,2,4,14,moderate
+DS005,Abdominal ultrasound (Mississippi State),0,0,0,1,0,1,poor
+DS006,ABIDE,3,2,0,0,4,9,moderate
+DS007,ACDC (Automatic Cardiac Diagnosis Challenge),0,0,3,4,4,11,moderate
+DS008,ACRIN 6668/RTOG 0235 Trial,2,3,0,4,3,12,moderate
+DS009,AD-MAGNet liver ultrasound,1,0,0,1,0,2,poor
+DS010,Aerts radiomics cohorts,4,0,0,3,3,10,moderate
+DS011,AKUDENTAL teeth instance segmentation,0,0,0,1,4,5,poor
+DS012,Alzheimer's Disease Neuroimaging Initiative (ADNI),1,0,1,1,4,7,poor
+DS013,AMOS,2,0,4,3,3,12,moderate
+DS014,AMYPAD-PNHS multimodal MRI,3,2,5,0,4,14,moderate
+DS015,Apical periodontitis panoramic dataset (Hanoi),0,0,0,3,4,7,poor
+DS016,APTOS 2019 Blindness Detection,2,0,0,2,0,4,poor
+DS017,Ar-PlaqSegm1 carotid plaque ultrasound (Argentina),0,1,0,3,3,7,poor
+DS018,ATAG 7T MRI data repository,0,2,3,3,4,12,moderate
+DS019,ATLAS v2.0,3,0,1,2,3,9,moderate
+DS020,AURORA-GB,2,2,3,5,3,15,moderate
+DS021,Automated measurement of fetal head circumference using 2D ultrasound images,0,0,1,2,3,6,poor
+DS022,autoPET-II,1,2,0,2,3,8,poor
+DS023,AV-DDH hip dysplasia,0,2,0,4,3,9,moderate
+DS024,Baby Open Brains (BOBs),0,3,3,3,4,13,moderate
+DS025,Bangladeshi CXR pneumonia (Dhaka Medical College),0,0,0,1,2,3,poor
+DS026,BCDR-FMR,0,1,0,3,3,7,poor
+DS027,BCN20000,0,2,0,3,1,6,poor
+DS028,BDCXR-3257,0,0,0,4,2,6,poor
+DS029,BDNeuro-MRI (Bangladesh),2,0,0,1,0,3,poor
+DS030,BEAMSTER,0,2,3,2,4,11,moderate
+DS031,BIMCV COVID-19+,2,2,4,3,2,13,moderate
+DS032,BoneFract,0,0,0,1,2,3,poor
+DS033,"Bone fracture radiographs, hand/hip/leg (Bangladesh)",1,0,0,1,2,4,poor
+DS034,Brain CT ICH (Raspberry Pi) dataset,2,0,0,1,0,3,poor
+DS035,BrainScape,3,3,5,0,4,15,moderate
+DS036,BRAR-anchored multimodal dental dataset,0,1,2,1,4,8,poor
+DS037,BraTS,3,0,1,4,2,10,moderate
+DS038,BraTS-MEN-RT,4,1,1,2,4,12,moderate
+DS039,BRaX,0,2,0,2,3,7,poor
+DS040,Breast AB-MRI (Makerere),1,0,0,1,2,4,poor
+DS041,Breast Cancer Screening -Digital Breast Tomosynthesis (BCS-DBT),1,0,0,3,2,6,poor
+DS042,BreastMammo / DenseMammo [a],0,0,0,2,2,4,poor
+DS043,BreastMammo / DenseMammo [b],0,0,0,2,2,4,poor
+DS044,Breast Ultrasound Dataset,0,2,3,1,4,10,moderate
+DS045,BSTT_CT,0,2,0,1,4,7,poor
+DS046,BTCV (Beyond The Cranial Vault),1,0,1,3,3,8,poor
+DS047,BUS-BRA,0,2,4,3,5,14,moderate
+DS048,BUS-CoT (BUS-Expert),1,0,0,4,4,9,moderate
+DS049,CACTUS,2,0,3,2,3,10,moderate
+DS050,Calgary-Campinas-359 (CC-359),4,2,5,2,0,13,moderate
+DS051,CAMUS,0,0,3,4,4,11,moderate
+DS052,CancerVerse,0,0,0,4,2,6,poor
+DS053,CANDID-PTX,0,1,4,3,4,12,moderate
+DS054,CAVRI-H5 macular OCT,0,0,2,1,2,5,poor
+DS055,CBIS-DDSM,2,1,0,5,4,12,moderate
+DS056,CBTN dataset,2,3,1,3,3,12,moderate
+DS057,CDD-CESM,0,2,5,4,4,15,moderate
+DS058,CFB-GBM (TCIA),0,1,5,1,2,9,moderate
+DS059,CHAOS,0,2,3,4,5,14,moderate
+DS060,CHASE_DB1,0,2,2,4,3,11,moderate
+DS061,Chest ImaGenome,1,3,0,2,3,9,moderate
+DS062,ChestX-ray14 + DS1 adjudicated CXR evaluation,4,2,0,2,3,11,moderate
+DS063,ChestX-ray8,0,0,0,2,3,5,poor
+DS064,CheXmask,3,0,0,3,5,11,moderate
+DS065,CheXpert,0,0,0,2,3,5,poor
+DS066,CheXpert Plus,1,1,0,2,1,5,poor
+DS067,CHMMOTv1 cardiac and hepatic T2* MRI,0,2,0,1,3,6,poor
+DS068,CLARUS700 ultra-widefield fundus,0,0,2,4,4,10,moderate
+DS069,CL-Detection 2023 cephalometric,3,0,0,1,1,5,poor
+DS070,Clinical brain MRI motion-artifact paired,0,0,0,0,1,1,poor
+DS071,CLUST 2015,3,0,4,3,3,13,moderate
+DS072,CMB-CRC (TCIA Cancer Moonshot Biobank),2,0,0,0,2,4,poor
+DS073,CMB-LCA (TCIA Cancer Moonshot Biobank),2,0,0,0,2,4,poor
+DS074,CMB-MEL (TCIA Cancer Moonshot Biobank),2,0,0,0,2,4,poor
+DS075,CMB-PCA (TCIA Cancer Moonshot Biobank),2,0,0,0,2,4,poor
+DS076,CMMD / Chinese Mammography Database,1,0,2,3,2,8,poor
+DS077,CMRxRecon,0,2,2,0,3,7,poor
+DS078,COBRA2026,3,0,1,0,3,7,poor
+DS079,COde Casangels oro-dental dataset,0,1,2,1,4,8,poor
+DS080,ColonVessels,0,3,3,2,4,12,moderate
+DS081,Cov-caldas,0,1,4,1,3,9,moderate
+DS082,"COVID-19 CXR (Pakistan, 2023-2024)",0,0,0,1,2,3,poor
+DS083,COVID-CT,4,2,0,2,3,11,moderate
+DS084,COVID Data for Shared Learning (CDSL),2,0,0,1,4,7,poor
+DS085,COVIDGR-1.0,0,0,0,4,3,7,poor
+DS086,COVQU,0,0,0,3,3,6,poor
+DS087,CSDI cataract fundus dataset,1,0,2,1,4,8,poor
+DS088,CT2Echo,0,0,0,1,1,2,poor
+DS089,CT-MRI Glioblastoma Multimodal Benchmark,1,0,0,1,1,3,poor
+DS090,CTooth / CTooth+,1,0,0,1,4,6,poor
+DS091,CT-ORG,0,0,0,2,3,5,poor
+DS092,CT-PEGCT-Diag,0,0,5,3,4,12,moderate
+DS093,"CT RECIST dataset (HCUCH, Chile)",0,2,2,1,4,9,moderate
+DS094,CXR-LT,1,0,0,2,4,7,poor
+DS095,Cyst-X,4,0,1,3,1,9,moderate
+DS096,DDTI (Digital Database of Thyroid Ultrasound Images),0,2,3,3,4,12,moderate
+DS097,Deep-learning enabled ultrasound based detection of gallbladder cancer in northern India,0,2,3,4,3,12,moderate
+DS098,DeepLesion,0,1,1,4,3,9,moderate
+DS099,Dental caries in bitewing radiographs (Czech),1,0,0,3,2,6,poor
+DS100,Dental CBCT Missing Teeth,2,2,4,1,4,13,moderate
+DS101,Dental implant periapical radiographs,0,0,0,0,2,2,poor
+DS102,DentalOPG-1550,1,0,0,2,3,6,poor
+DS103,"Dental OPG X-ray Dataset, six classes",2,0,0,1,3,6,poor
+DS104,Dental Periapical X-ray Dataset (Jordan),0,0,0,1,4,5,poor
+DS105,"Dental RVG and OPG X-ray images, multi-disease",0,0,0,1,3,4,poor
+DS106,DENTEX,2,0,2,1,2,7,poor
+DS107,DentIRO,2,1,0,4,2,9,moderate
+DS108,"DentVoxel (dental CBCT, 38 structures)",0,1,3,1,4,9,moderate
+DS109,Diverse Dermatology Images (DDI),0,3,0,5,4,12,moderate
+DS110,DMIST,3,3,4,4,2,16,moderate
+DS111,DOLCHID,0,0,0,3,4,7,poor
+DS112,DRISHTI-GS1,0,1,2,4,3,10,moderate
+DS113,Duke-Breast-Cancer-MRI,0,1,1,4,2,8,poor
+DS114,EAY131 (NCI-MATCH),2,3,0,0,1,6,poor
+DS115,EchoNet-Dynamic,2,2,4,3,4,15,moderate
+DS116,EchoNet-LVH,1,0,0,2,1,4,poor
+DS117,EchoNSTE-MI echocardiography (Jakarta),0,0,0,3,3,6,poor
+DS118,ECPC-IDS,0,0,2,3,3,8,poor
+DS119,Elbow CT 201,0,1,0,3,2,6,poor
+DS120,EMBED,2,3,4,3,3,15,moderate
+DS121,Emory Knee Radiograph (MRKR) dataset,2,3,0,2,3,10,moderate
+DS122,ENHANCE.PET 1.6k,3,2,5,2,3,15,moderate
+DS123,ExAn-MTM mandibular third molar,1,0,0,1,4,6,poor
+DS124,EyePACS Kaggle Diabetic Retinopathy Detection,0,0,0,2,0,2,poor
+DS125,fastMRI,2,0,3,2,2,9,moderate
+DS126,FDG-PET-CT-Lesions,0,2,2,2,3,9,moderate
+DS127,FETUS 2026,2,0,0,1,1,4,poor
+DS128,FIMD fundus myopia development,1,1,0,1,0,3,poor
+DS129,Fitzpatrick 17k,0,1,0,1,1,3,poor
+DS130,FLARE22,3,1,4,3,3,14,moderate
+DS131,Fractured vs non-fractured bone X-rays,2,0,0,2,3,7,poor
+DS132,FUSEP early-pregnancy fetal ultrasound benchmark,2,0,4,2,2,10,moderate
+DS133,Gastric-X,1,1,0,3,1,6,poor
+DS134,Ghana Brain CT Stroke Development Dataset,0,0,0,1,2,3,poor
+DS135,Glioblastoma MRI dataset (MGMT profiling),3,0,5,3,4,15,moderate
+DS136,Glioblastoma multiforme brain MRI (Mendeley),0,0,0,2,3,5,poor
+DS137,HAM10000,4,2,2,5,3,16,moderate
+DS138,HECKTOR,4,2,5,3,3,17,strong
+DS139,Hereditary multiple exostoses X-rays,0,2,0,1,3,6,poor
+DS140,HNSCC Version 4,1,0,0,2,3,6,poor
+DS141,HNTS-MRG 2024,0,0,0,2,2,4,poor
+DS142,HRCTv1-COVID-19 chest CT,0,1,0,1,3,5,poor
+DS143,Human Connectome Project (HCP),2,1,5,0,4,12,moderate
+DS144,IDRiD,0,0,3,3,4,10,moderate
+DS145,INbreast,0,2,2,4,4,12,moderate
+DS146,Indiana Chest X-ray Collection,2,0,0,2,3,7,poor
+DS147,INSTANCE,0,0,1,2,2,5,poor
+DS148,Intraoral radiographic database (periapical),0,0,0,2,2,4,poor
+DS149,Intrapartum Ultrasound Grand Challenge 2024,2,1,4,3,0,10,moderate
+DS150,IPCTI incisor pulp chamber CBCT,1,2,0,1,4,8,poor
+DS151,IXI,2,1,5,0,3,11,moderate
+DS152,KARI,0,3,3,2,2,10,moderate
+DS153,Kermany OCT,4,1,4,2,3,14,moderate
+DS154,"KidneyCT-ID abdominal CT (Malang, Indonesia)",0,1,0,2,2,5,poor
+DS155,KiTS19,0,2,0,4,3,9,moderate
+DS156,"Knee radiographs for OA (Netrokona, Bangladesh)",0,0,0,2,2,4,poor
+DS157,KUB-StoneX,2,0,0,3,4,9,moderate
+DS158,LCTSC,2,0,0,3,4,9,moderate
+DS159,LGE-Mi40 cardiac MRI,0,0,1,1,3,5,poor
+DS160,LIDC-IDRI,2,0,5,4,4,15,moderate
+DS161,LiTS,3,0,1,4,4,12,moderate
+DS162,LoDoPaB-CT,2,0,1,4,5,12,moderate
+DS163,"Longitudinal-CT (melanoma, autoPET)",0,0,0,1,2,3,poor
+DS164,LSMA-PQR lumbar spine MRI,0,0,0,2,3,5,poor
+DS165,LSS MRI AISSLab spine,0,0,0,2,3,5,poor
+DS166,LSS-NLST CT exams,2,1,4,2,4,13,moderate
+DS167,Lumbar Spine 3D Axial MRI (Firat University),0,0,5,2,2,9,moderate
+DS168,Lumbar spine segmentation in MR images: a dataset and a public benchmark,2,1,1,2,5,11,moderate
+DS169,LUNA16,2,0,5,4,4,15,moderate
+DS170,"Lung CT, Tripura (Agartala)",0,0,0,2,3,5,poor
+DS171,Lung-PET-CT-Dx,0,0,1,4,2,7,poor
+DS172,LUS-7Seg hepatobiliary ultrasound,0,0,0,2,2,4,poor
+DS173,LymphAtlas,0,2,3,2,3,10,moderate
+DS174,Mammo-Bench,5,1,0,1,4,11,moderate
+DS175,Mammogram image dataset for breast cancer detection,0,0,0,5,3,8,poor
+DS176,MAPLES-DR,1,0,0,5,4,10,moderate
+DS177,Mayo Clinic Study of Aging (MCSA),0,3,3,1,4,11,moderate
+DS178,mBRSET,1,2,2,4,3,12,moderate
+DS179,MCFI multi-session fundus,0,1,3,1,2,7,poor
+DS180,MC set; Shenzhen set,4,0,0,2,3,9,moderate
+DS181,MD-OPG mixed dentition orthopantomograms,1,0,0,1,2,4,poor
+DS182,Medical Segmentation Decathlon (MSD),3,0,0,4,4,11,moderate
+DS183,MedMNIST v2,3,0,0,1,4,8,poor
+DS184,Messidor,2,0,2,4,3,11,moderate
+DS185,MIAS,1,0,0,1,1,3,poor
+DS186,MICCAI 2026 FM Ultrasound Biometry challenge,0,0,0,1,1,2,poor
+DS187,MIDRC: UChicago SCOPE MRI / Duke CSpineSeg [a],0,0,0,1,0,1,poor
+DS188,MIDRC: UChicago SCOPE MRI / Duke CSpineSeg [b],0,0,0,1,4,5,poor
+DS189,MIMIC-CXR,0,0,0,3,4,7,poor
+DS190,MIMIC-IV,0,2,0,1,5,8,poor
+DS191,MMOTU,0,1,2,4,2,9,moderate
+DS192,MMRDR multimodal retinal dataset,1,0,4,1,4,10,moderate
+DS193,M&Ms,4,0,5,2,4,15,moderate
+DS194,M&Ms-2 Challenge,2,0,4,4,3,13,moderate
+DS195,MOPG-7 multi-clinic OPG (Bangladesh),2,0,0,1,3,6,poor
+DS196,MOSAICMRI,0,1,3,0,3,7,poor
+DS197,MRI Images Dataset of Spine (sagittal),1,0,0,2,0,3,poor
+DS198,MRIxFields2026,2,0,1,0,1,4,poor
+DS199,MS-CXR,1,2,0,3,3,9,moderate
+DS200,"Multi-center panoramic dataset (impacted teeth, periodontitis, caries)",2,0,0,1,4,7,poor
+DS201,Multi-class retinal fundus (Rajbari Eye Clinic),0,0,0,1,2,3,poor
+DS202,"Multimodal Dental Dataset (MMDental, PhysioNet)",0,2,5,2,5,14,moderate
+DS203,Multi-physician dental EMR + panoramic (figshare),0,0,0,1,4,5,poor
+DS204,NAFLD ultrasound dataset,0,1,0,1,0,2,poor
+DS205,Naija-CXR,2,1,0,2,2,7,poor
+DS206,NeuroVision-CT (Bangladesh),0,0,0,1,0,1,poor
+DS207,NLST,2,3,0,2,3,10,moderate
+DS208,"Normal CXR, 9,364 cases (Pakistan)",0,0,0,1,2,3,poor
+DS209,OASIS-3,0,3,1,1,3,8,poor
+DS210,OCTID,0,1,3,2,5,11,moderate
+DS211,OCT macular disease dataset,0,0,2,4,4,10,moderate
+DS212,OdontoAI open panoramic radiographs (O2PR),1,0,0,1,0,2,poor
+DS213,OLIVES,0,0,2,4,4,10,moderate
+DS214,OpenBHB,5,2,1,2,4,14,moderate
+DS215,OpenNeuro,3,0,0,1,3,7,poor
+DS216,OPG teeth segmentation and numbering (Pakistan),1,0,0,1,2,4,poor
+DS217,OPTIMAM Mammography Image Database (OMI-DB),2,1,0,3,1,7,poor
+DS218,ORIGA -light,0,1,0,2,1,4,poor
+DS219,OrthoFrac-XR,2,0,0,3,3,8,poor
+DS220,PadChest,0,2,2,2,3,9,moderate
+DS221,PAD-UFES-20,0,3,0,3,4,10,moderate
+DS222,Paired Head CT-MRI Dataset,0,2,5,5,4,16,moderate
+DS223,Paired multi-frame ultrasound + reports,1,0,0,1,3,5,poor
+DS224,PALM,0,3,4,5,5,17,strong
+DS225,Pancreas-CT,0,2,5,3,3,13,moderate
+DS226,PanDent tooth-level panoramic benchmark,0,0,0,1,1,2,poor
+DS227,PanoraDent,2,0,0,1,5,8,poor
+DS228,Panoramic caries segmentation,1,0,0,1,4,6,poor
+DS229,Panoramic dental X-ray dataset (Tunisia),1,0,3,1,4,9,moderate
+DS230,Panoramic-Paraguay,1,0,0,1,4,6,poor
+DS231,"Panoramic radiographs, two-stage caries detection",0,0,0,4,2,6,poor
+DS232,Panoramic X-rays with segmented mandibles (Iran),1,0,0,1,4,6,poor
+DS233,PanTrack,0,0,2,2,2,6,poor
+DS234,Parotid gland tumour MRI,0,1,0,1,2,4,poor
+DS235,PediaSHF-DX,0,0,0,1,4,5,poor
+DS236,Pediatric brain MRI motion (Rigshospitalet),0,0,0,1,0,1,poor
+DS237,Pedi-Cranial-CT-Healthy (TCIA),0,1,0,0,2,3,poor
+DS238,PediURF,0,0,0,4,4,8,poor
+DS239,PENGWIN Task 1,0,0,0,2,4,6,poor
+DS240,PENGWIN Task 2,0,0,0,1,4,5,poor
+DS241,Penn Epilepsy 3T-7T MRI + iEEG,0,2,1,0,4,7,poor
+DS242,"Periapical radiographs, vertical root fracture risk",0,0,0,1,1,2,poor
+DS243,PETWB-REP,0,2,3,3,5,13,moderate
+DS244,PH²,0,0,2,3,1,6,poor
+DS245,PhysioNet dental CBCT/multimodal (2022),0,0,0,1,5,6,poor
+DS246,PI-CAI Challenge,3,1,4,3,0,11,moderate
+DS247,PMCanalSeg,0,0,0,1,4,5,poor
+DS248,PMRAM Bangladeshi brain cancer MRI,2,0,0,2,3,7,poor
+DS249,"Pneumonia CXR dataset (Pakistan, 2023-2024)",0,0,0,1,2,3,poor
+DS250,Point-of-care gastric ultrasound in healthy volunteers (PhysioNet),0,2,3,1,3,9,moderate
+DS251,PRAD-10K periapical radiographs,1,0,0,1,1,3,poor
+DS252,"Primary CXR dataset, Epic Chittagong",0,0,0,1,1,2,poor
+DS253,PROSTATEx,1,0,3,3,2,9,moderate
+DS254,PROTEAS Brain Metastases,1,0,0,1,0,2,poor
+DS255,PSFHS2023,2,2,5,4,5,18,strong
+DS256,PSMA-PET-CT-Lesions (TCIA),0,1,5,1,2,9,moderate
+DS257,Pulp exposure periapical dataset,4,0,0,1,4,9,moderate
+DS258,QaTa-COV19,0,0,0,2,3,5,poor
+DS259,Quantitative Neuroimaging Laboratory Dataset (QNLD),2,3,3,0,5,13,moderate
+DS260,RadImageNet,0,0,0,3,4,7,poor
+DS261,RAM-H1200,2,1,0,1,1,5,poor
+DS262,RANZCR CLiP,0,0,0,1,1,2,poor
+DS263,RATIC,3,2,4,4,4,17,strong
+DS264,REFLACX,1,0,0,3,4,8,poor
+DS265,REFUGE,0,0,0,4,2,6,poor
+DS266,Regensburg Pediatric Appendicitis Dataset,0,2,2,3,5,12,moderate
+DS267,RenSeg-KidneyCT,0,0,0,2,5,7,poor
+DS268,Retina Identification Database (RIDB),0,0,2,2,5,9,moderate
+DS269,ReXGradient-160K,2,2,0,0,2,6,poor
+DS270,RFJ-Bench finger-joint X-rays (Dazhou),1,0,0,1,1,3,poor
+DS271,RFMiD,2,0,5,4,4,15,moderate
+DS272,RibFrac,0,0,4,3,3,10,moderate
+DS273,RIDER Lung PET-CT Collection,1,0,5,0,4,10,moderate
+DS274,Romanian panoramic dental conditions dataset,2,0,2,1,4,9,moderate
+DS275,RSNA 2026 Knee Abnormality Detection,3,0,0,1,1,5,poor
+DS276,RSNA Bone Age,1,2,0,1,3,7,poor
+DS277,RSNA Cervical Spine Fracture,3,2,1,4,4,14,moderate
+DS278,RSNA Intracranial Aneurysm,0,2,0,2,2,6,poor
+DS279,RSNA Intracranial Hemorrhage Detection Dataset,4,0,0,0,3,7,poor
+DS280,RSNA LumbarDISC,3,2,5,4,4,18,strong
+DS281,RSNA Pneumonia Detection Challenge,1,0,0,2,1,4,poor
+DS282,RSNA Pulmonary Embolism CT,4,2,1,4,4,15,moderate
+DS283,RSNA Screening Mammography Breast Cancer Detection,0,2,0,3,2,7,poor
+DS284,SAROS,3,1,0,2,5,11,moderate
+DS285,Shenzhen Chest X-ray Dataset,0,0,0,4,1,5,poor
+DS286,SIIM-ACR Pneumothorax Segmentation 2019,0,0,0,1,1,2,poor
+DS287,SIIM-ISIC 2020 Melanoma Classification Challenge Dataset,5,2,2,4,4,17,strong
+DS288,SKM-TEA,0,0,1,5,2,8,poor
+DS289,SMC-LUD / Pulmonary US dataset / PlaTiF (Sci Data 2026) [a],0,0,0,3,4,7,poor
+DS290,SMC-LUD / Pulmonary US dataset / PlaTiF (Sci Data 2026) [c],0,1,0,3,4,8,poor
+DS291,Spinal-Multiple-Myeloma-SEG (TCIA),0,2,2,1,2,7,poor
+DS292,Stanford chest radiograph normal/abnormal classification study dataset,0,0,0,4,4,8,poor
+DS293,STARE,1,0,0,2,0,3,poor
+DS294,STS-Tooth (MICCAI 2023 semi-supervised tooth segmentation),2,0,1,1,2,6,poor
+DS295,SwissPancreas,0,0,0,1,1,2,poor
+DS296,TAIX-Ray,0,2,2,3,4,11,moderate
+DS297,TBX11K,1,2,0,3,2,8,poor
+DS298,The MCIC Collection,2,3,5,4,4,18,strong
+DS299,The National CT Colonography Trial (ACRIN 6664),1,2,0,0,3,6,poor
+DS300,The Open Kidney Ultrasound Data Set,0,2,4,4,4,14,moderate
+DS301,The Parkinson Progression Marker Initiative (PPMI),3,0,2,2,4,11,moderate
+DS302,"Tibial shaft X-rays (Kalmunai, Sri Lanka)",0,1,0,1,2,4,poor
+DS303,Tlemcen-NeuroOncMRI (Algeria),0,0,0,1,3,4,poor
+DS304,TN3K,0,0,4,4,4,12,moderate
+DS305,TN5000,0,0,3,5,4,12,moderate
+DS306,ToothPix,1,0,0,1,0,2,poor
+DS307,TopAneu 2026,4,0,0,1,2,7,poor
+DS308,"Total-body dynamic FDG PET/CT/MRI, 100 healthy adults",0,2,3,1,4,10,moderate
+DS309,TotalSegmentator CT,3,2,2,3,5,15,moderate
+DS310,TotalSegmentator MRI,2,2,1,3,5,13,moderate
+DS311,Tuberculosis chest X-rays (Mendeley),0,0,0,1,3,4,poor
+DS312,Tufts Dental Database,0,0,0,1,4,5,poor
+DS313,UCSD-BMETS-Longitudinal (TCIA),0,1,0,1,2,4,poor
+DS314,UCSD-VS-Longitudinal (TCIA),0,1,5,1,2,9,moderate
+DS315,UFBA-UESC dental images,1,0,0,1,0,2,poor
+DS316,UK Biobank,2,3,5,2,4,16,moderate
+DS317,ULS23,2,1,0,2,4,9,moderate
+DS318,"Ultrasonic report data (Union Hospital, Wuhan)",0,0,0,1,2,3,poor
+DS319,Ultrasound Fetus dataset,0,0,0,1,0,1,poor
+DS320,Ultra-wide-field SLO fundus DR dataset,2,3,0,1,4,10,moderate
+DS321,UTSW-Glioma,0,1,0,3,4,8,poor
+DS322,VerSe,3,1,4,3,3,14,moderate
+DS323,ViMed-PET-CT (VietPET-RoI is a subset),0,0,0,1,4,5,poor
+DS324,VinDr-CXR,2,2,4,4,3,15,moderate
+DS325,VinDr-Mammo,2,0,4,4,5,15,moderate
+DS326,VinDr-PCXR,2,1,0,2,2,7,poor
+DS327,VinDr-SpineXR,2,0,0,3,2,7,poor
+DS328,WMH Segmentation Challenge,4,2,5,3,3,17,strong
+DS329,WORD,0,0,0,4,3,7,poor
+DS330,X-Raydar Multimodal,1,0,0,1,1,3,poor
+DS331,Xstoxservices CT kidney dataset,0,0,0,1,2,3,poor

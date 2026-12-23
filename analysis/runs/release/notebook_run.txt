@@ -1,0 +1,476 @@
+Cell 5
+combined_1265: 1,265 submissions
+AI/ML cohort disposition
+Included    1265
+
+Cell 7
+Cohort: 1,265 devices
+Pathway
+510(k)     1250
+De Novo       9
+PMA           6
+Name: count, dtype: Int64
+
+Cell 9
+Identified predicate links: 574
+Known predicate ages: 425
+
+Cell 14
+Training-data description rate: 31.5% [29.0%-34.2%]
+Training-demographic rate:      4.2% [3.2%-5.4%]
+
+Cell 16
+Demographic cliff (Age - Race): 26.0%
+Training-country HHI: 1306
+Mean composite J: 3.47 +/- 3.62 SD
+Scored submissions: 1,262 of 1,265
+  Low transparency (0-5): 67.4% [64.8%-70.0%]
+  Moderate transparency (6-10): 29.8% [27.3%-32.4%]
+  High transparency (11-15): 2.8% [2.0%-3.8%]
+
+K1 document quality:
+K1-Document_Quality
+Sparse                                                                                          47.0%
+Moderate                                                                                        30.0%
+Rich                                                                                             6.5%
+Opaque                                                                                           4.7%
+Moderate.                                                                                        2.9%
+                                                                                                ...  
+Partial, with feature-specific datasets and caveats.                                             0.1%
+Detailed performance, with missing exact denominators and acquisition metadata.                  0.1%
+Detailed per-indication evidence with missing scanner models and several demographic fields.     0.1%
+Detailed feature-specific validation with caveats.                                               0.1%
+Detailed feature studies with demographic and provenance limitations.                            0.1%
+Name: proportion, Length: 83, dtype: object
+
+Cell 18
+             Gap theme  Count  pct
+               no race     11  0.9
+               us only      3  0.2
+   single manufacturer      2  0.2
+           single-site      1  0.1
+           single site      0  0.0
+        single country      0  0.0
+          no ethnicity      0  0.0
+        single scanner      0  0.0
+training not disclosed      0  0.0
+           no subgroup      0  0.0
+
+Cell 20
+         field    n  statistic       p                                            method  p_bonferroni
+  Training Age 1265   7.402481 0.07555 Monte Carlo conditional chi-square (19,999 draws)        0.6044
+  Training Sex 1265   0.598718 1.00000 Monte Carlo conditional chi-square (19,999 draws)        1.0000
+ Training Race 1265   9.115489 0.14180 Monte Carlo conditional chi-square (19,999 draws)        1.0000
+       Val Age 1265   7.803538 0.01475 Monte Carlo conditional chi-square (19,999 draws)        0.1180
+       Val Sex 1265   4.086854 0.13830 Monte Carlo conditional chi-square (19,999 draws)        1.0000
+      Val Race 1265   1.595867 0.48495 Monte Carlo conditional chi-square (19,999 draws)        1.0000
+       Val BMI 1265   2.840852 0.23520 Monte Carlo conditional chi-square (19,999 draws)        1.0000
+Val Prevalence 1265  22.382767 0.00005 Monte Carlo conditional chi-square (19,999 draws)        0.0004
+
+Cell 22
+         field    n  T_statistic      p_value  p_bonferroni
+  Training Age 1265     2.831741 4.629532e-03  3.703625e-02
+  Training Sex 1265     2.923003 3.466735e-03  2.773388e-02
+ Training Race 1265     2.075452 3.794465e-02  3.035572e-01
+       Val Age 1265    10.861359 1.761082e-27  1.408866e-26
+       Val Sex 1265     9.490856 2.291442e-21  1.833153e-20
+      Val Race 1265     7.972222 1.558462e-15  1.246770e-14
+       Val BMI 1265     5.994402 2.042352e-09  1.633882e-08
+Val Prevalence 1265     3.730107 1.913982e-04  1.531185e-03
+
+Cell 24
+                   model           outcome term    n  events  parameters  odds_ratio   ci_low  ci_high        p                                         method  max_abs_adjusted_score                                                             formula
+P1_training_demographics Any_Demo_Reported Year 1265      53          20     1.23938 1.065471 1.470861 0.004225 Firth with profile penalized-likelihood 95% CI            8.320696e-08 Any_Demo_Reported ~ Year + C(Modality_Clean) + C(Body_Region_Clean)
+
+Cell 26
+{"model": "P1_document_quality_ordinal", "candidate_n": 1265, "complete_case_n": 1117, "outcome_counts": {"Sparse": 595, "Moderate": 380, "Rich": 82, "Opaque": 60}, "converged": true, "finite_uncertainty": true, "fitted_n": 1117, "warnings": [], "potential_separation_or_instability": true, "status": "unstable", "reduced_exploratory_fit": {"status": "estimable", "predictors": ["Pathway", "Published_Year", "Primary_Modality"], "pooled_levels": {"Pathway": ["De Novo", "PMA"], "Primary_Modality": ["2D radiography", "2D/3D imaging", "C-arm fluoroscopy", "CBCT", "CBCT and intraoral digital impression", "CCTA", "CR / DR radiography", "CT and MRI", "CT angiography", "CT simulation", "CT, MRI", "CT, MRI, PET", "CT, sCT and CTA", "CT/CTA", "CT/MR", "CT/MRI", "CT/X-ray fluoroscopy", "CT; MRI", "CTA", "CTA/MRI", "CTA/mCTA", "Chest radiography", "DBT mammography", "Dental radiography", "FFDM/DBT", "Fluoroscopy", "Low-dose chest CT", "MRI/PET", "Mammography (FFDM/DBT)", "Mammography (digital breast tomosynthesis)", "Multi-modality (CBCT and digital impressions)", "Multi-modality (CT and MRI)", "Multi-modality (CT, C-arm CT, MRI)", "Multi-modality (CT, CBCT, MRI)", "Multi-modality (CT, MRI)", "Multi-modality (CT, PET, MRI)", "Multi-modality (CT, PET, PET/CT, MRI, CBCT)", "Multi-modality (CT; MRI)", "NR", "Noncontrast CT", "Nuclear medicine (planar, SPECT and PET)", "Nuclear medicine and CT", "Other (PET)", "Other (intravascular OCT)", "PET", "PET/CT and PET/MR", "Photon-counting CT", "Radiographic imaging", "Radiography", "Radiotherapy planning", "SPECT", "TEE"]}, "n": 1117, "warnings": []}}
+
+Cell 28
+Notebook cell 28:17: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+Notebook cell 28:17: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+Notebook cell 28:17: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+Notebook cell 28:17: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+Stratified files saved.
+
+Cell 30
+Table 1 saved.
+
+Cell 32
+Fig 1A saved.
+
+Cell 34
+Fig 1B saved.
+
+Cell 36
+Fig 1C saved.
+
+Cell 38
+Sankey data saved. Building Plotly Sankey figure...
+Fig 1D saved.
+
+Cell 41
+P2 done.
+
+Cell 43
+Kruskal-Wallis J3 x modality: H=55.084, p=0.0000
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:               J3_Score   R-squared:                       0.399
+Model:                            OLS   Adj. R-squared:                  0.361
+Method:                 Least Squares   F-statistic:                     10.51
+Date:                Wed, 23 Dec 2026   Prob (F-statistic):           4.35e-87
+Time:                        09:29:21   Log-Likelihood:                -2150.2
+No. Observations:                1262   AIC:                             4452.
+Df Residuals:                    1186   BIC:                             4843.
+Df Model:                          75                                         
+Covariance Type:            nonrobust                                         
+========================================================================================================================================
+                                                                           coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                             -122.3639     34.135     -3.585      0.000    -189.335     -55.393
+C(Pathway)[T.De Novo]                                                    0.8027      0.461      1.740      0.082      -0.102       1.708
+C(Pathway)[T.PMA]                                                       -0.7971      0.592     -1.346      0.179      -1.959       0.365
+C(Primary_Modality)[T.2D/3D imaging]                                     1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.C-arm fluoroscopy]                                -1.3892      1.941     -0.716      0.474      -5.197       2.418
+C(Primary_Modality)[T.CBCT]                                              2.4310      1.456      1.670      0.095      -0.425       5.287
+C(Primary_Modality)[T.CCTA]                                              3.8473      1.680      2.290      0.022       0.552       7.143
+C(Primary_Modality)[T.CR / DR radiography]                               1.9162      1.942      0.987      0.324      -1.894       5.727
+C(Primary_Modality)[T.CT]                                                2.7320      1.374      1.988      0.047       0.035       5.429
+C(Primary_Modality)[T.CT and MR]                                         3.3473      1.680      1.993      0.047       0.052       6.643
+C(Primary_Modality)[T.CT and MRI]                                        2.3587      1.503      1.569      0.117      -0.591       5.308
+C(Primary_Modality)[T.CT and fluoroscopy]                                1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.CT and synthetic CT]                               2.6108      1.941      1.345      0.179      -1.197       6.418
+C(Primary_Modality)[T.CT angiography]                                    4.0000      1.940      2.062      0.039       0.195       7.805
+C(Primary_Modality)[T.CT simulation]                                    -1.3892      1.941     -0.716      0.474      -5.197       2.418
+C(Primary_Modality)[T.CT, MRI]                                           4.6946      1.940      2.420      0.016       0.889       8.501
+C(Primary_Modality)[T.CT, MRI, PET]                                      4.0000      1.940      2.062      0.039       0.195       7.805
+C(Primary_Modality)[T.CT, sCT and CTA]                                   1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.CT/CTA]                                            1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.CT/MR]                                             4.0000      1.940      2.062      0.039       0.195       7.805
+C(Primary_Modality)[T.CT/MRI]                                            3.3473      1.533      2.183      0.029       0.339       6.356
+C(Primary_Modality)[T.CT; MRI]                                           4.1791      1.940      2.154      0.031       0.372       7.986
+C(Primary_Modality)[T.CTA]                                               4.2315      1.584      2.672      0.008       1.124       7.339
+C(Primary_Modality)[T.CTA and MRA]                                       4.0000      1.940      2.062      0.039       0.195       7.805
+C(Primary_Modality)[T.CTA/MRI]                                           5.3892      1.941      2.777      0.006       1.582       9.197
+C(Primary_Modality)[T.CTA/mCTA]                                          1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.Chest radiography]                                 3.3054      1.940      1.704      0.089      -0.501       7.111
+C(Primary_Modality)[T.DBT]                                               2.5801      1.409      1.831      0.067      -0.184       5.344
+C(Primary_Modality)[T.DBT mammography]                                   4.0000      1.940      2.062      0.039       0.195       7.805
+C(Primary_Modality)[T.Dental radiography]                                1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.FFDM/DBT]                                         -1.3892      1.941     -0.716      0.474      -5.197       2.418
+C(Primary_Modality)[T.Fluoroscopy]                                       2.0208      1.412      1.431      0.153      -0.750       4.792
+C(Primary_Modality)[T.Low-dose chest CT]                                 2.6108      1.941      1.345      0.179      -1.197       6.418
+C(Primary_Modality)[T.MRI]                                               2.2684      1.375      1.649      0.099      -0.430       4.967
+C(Primary_Modality)[T.MRI and PET]                                       3.3054      1.940      1.704      0.089      -0.501       7.111
+C(Primary_Modality)[T.MRI for AI; integrated PET/MR]                     1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.MRI/PET]                                           3.3054      1.940      1.704      0.089      -0.501       7.111
+C(Primary_Modality)[T.Mammography]                                       2.7850      1.393      1.999      0.046       0.052       5.518
+C(Primary_Modality)[T.Mammography (FFDM/DBT)]                        -3.318e-14      1.940  -1.71e-14      1.000      -3.805       3.805
+C(Primary_Modality)[T.Mammography (digital breast tomosynthesis)]        0.6705      1.941      0.345      0.730      -3.138       4.479
+C(Primary_Modality)[T.Multi-modality]                                    1.9635      1.390      1.413      0.158      -0.763       4.690
+C(Primary_Modality)[T.Multi-modality (CBCT and digital impressions)]     4.0000      1.940      2.062      0.039       0.195       7.805
+C(Primary_Modality)[T.Multi-modality (CT and MRI)]                       1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.Multi-modality (CT, C-arm CT, MRI)]                1.5086      1.941      0.777      0.437      -2.299       5.316
+C(Primary_Modality)[T.Multi-modality (CT, CBCT, MRI)]                    1.6878      1.942      0.869      0.385      -2.122       5.497
+C(Primary_Modality)[T.Multi-modality (CT, MRI)]                          0.2388      1.941      0.123      0.902      -3.569       4.047
+C(Primary_Modality)[T.Multi-modality (CT, PET, MRI)]                     1.7773      1.683      1.056      0.291      -1.525       5.080
+C(Primary_Modality)[T.Multi-modality (CT, PET, PET/CT, MRI, CBCT)]       1.7475      1.683      1.038      0.299      -1.554       5.049
+C(Primary_Modality)[T.Multi-modality (CT; MRI)]                          1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.Multi-modality (Mammography; DBT)]                 1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.NR]                                                0.8737      1.681      0.520      0.603      -2.423       4.171
+C(Primary_Modality)[T.Noncontrast CT]                                    1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.Nuclear medicine (planar, SPECT and PET)]          1.7475      1.942      0.900      0.368      -2.063       5.558
+C(Primary_Modality)[T.Nuclear medicine and CT]                           1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.Other]                                             1.8630      1.390      1.340      0.181      -0.865       4.591
+C(Primary_Modality)[T.Other (PET)]                                       3.7475      1.942      1.929      0.054      -0.063       7.558
+C(Primary_Modality)[T.Other (intravascular OCT)]                         1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.PET]                                               1.5684      1.681      0.933      0.351      -1.730       4.867
+C(Primary_Modality)[T.PET, SPECT, CT and MRI]                            1.0000      1.940      0.516      0.606      -2.805       4.805
+C(Primary_Modality)[T.PET/CT]                                            1.7705      1.396      1.268      0.205      -0.968       4.509
+C(Primary_Modality)[T.PET/CT and PET/MR]                                 4.0000      1.940      2.062      0.039       0.195       7.805
+C(Primary_Modality)[T.Photon-counting CT]                                2.3892      1.941      1.231      0.219      -1.418       6.197
+C(Primary_Modality)[T.Radiographic imaging]                              1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.Radiography]                                       2.4351      1.584      1.538      0.124      -0.672       5.542
+C(Primary_Modality)[T.Radiotherapy planning]                             1.4489      1.941      0.747      0.455      -2.358       5.256
+C(Primary_Modality)[T.SPECT]                                             2.0850      1.534      1.359      0.174      -0.926       5.096
+C(Primary_Modality)[T.SPECT/CT, SPECT for AI]                            1.6946      1.940      0.874      0.383      -2.111       5.501
+C(Primary_Modality)[T.TEE]                                               1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.Ultrasound]                                        1.8754      1.375      1.364      0.173      -0.823       4.573
+C(Primary_Modality)[T.X-ray]                                             2.1751      1.377      1.579      0.115      -0.527       4.878
+C(Primary_Modality)[T.X-ray and fluoroscopy]                             1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.X-ray and ultrasound]                              2.3892      1.941      1.231      0.219      -1.418       6.197
+C(Primary_Modality)[T.X-ray angiography for AI; multimodal PACS]         1.3892      1.941      0.716      0.474      -2.418       5.197
+C(Primary_Modality)[T.kV CBCT for AI; image-guided radiotherapy]         3.3892      1.941      1.746      0.081      -0.418       7.197
+Published_Year                                                           0.0597      0.017      3.545      0.000       0.027       0.093
+J2_Score                                                                 0.6946      0.033     21.163      0.000       0.630       0.759
+==============================================================================
+Omnibus:                       56.035   Durbin-Watson:                   2.006
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               62.460
+Skew:                           0.537   Prob(JB):                     2.73e-14
+Kurtosis:                       3.181   Cond. No.                     1.79e+06
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.79e+06. This might indicate that there are
+strong multicollinearity or other numerical problems.
+
+Cell 45
+Table 2:
+                                           kVp_reported  ...  Multi_protocol
+Primary_Modality                                         ...                
+2D radiography                                    0.000  ...           0.000
+2D/3D imaging                                     0.000  ...           0.000
+C-arm fluoroscopy                                 0.000  ...           0.000
+CBCT                                              0.000  ...           0.000
+CBCT and intraoral digital impression             0.000  ...           0.000
+...                                                 ...  ...             ...
+X-ray                                             0.029  ...           0.022
+X-ray and fluoroscopy                             0.000  ...           0.000
+X-ray and ultrasound                              0.000  ...           0.000
+X-ray angiography for AI; multimodal PACS         0.000  ...           0.000
+kV CBCT for AI; image-guided radiotherapy         0.000  ...           0.000
+
+[74 rows x 5 columns]
+
+Cell 47
+Fig 2A saved.
+
+Cell 48
+Fig 2A split saved.
+
+Cell 50
+Notebook cell 50:37: UserWarning: Tight layout not applied. The bottom and top margins cannot be made large enough to accommodate all Axes decorations.
+Fig 2B saved.
+
+Cell 51
+Notebook cell 51:50: UserWarning: Tight layout not applied. The bottom and top margins cannot be made large enough to accommodate all Axes decorations.
+Fig 2B (Violin) saved.
+
+Cell 53
+Fig 2C saved.
+
+Cell 55
+Fig 2D saved.
+
+Cell 56
+Fig 2D split saved.
+
+Cell 59
+P3 done.
+
+Cell 61
+n=100 most recent: age mean=2.2 median=2.0 max=6
+chain depth mean=0.9 max=6
+
+Cell 63
+Pearson r=0.104 p=0.0002 | Spearman rho=0.086 p=0.0021
+
+Cell 65
+       model         outcome term   n  events  parameters  odds_ratio   ci_low  ci_high            p                                         method  max_abs_adjusted_score                                                                            formula
+P3_multisite Multi_Site_Flag Year 247     167          12    1.452064 1.242701  1.72073 9.704927e-07 Firth with profile penalized-likelihood 95% CI            1.439569e-07 Multi_Site_Flag ~ Year + C(Pathway) + C(Primary_Modality) + C(Primary_Body_Region)
+
+Cell 67
+KM curve saved.
+
+Cell 69
+Fig 3A saved.
+
+Cell 71
+Fig 3B saved.
+
+Cell 73
+Fig 3C saved.
+
+Cell 74
+Fig 3D saved.
+
+Cell 76
+Fig 3E choropleth saved to OUT_ALL.
+
+Cell 78
+Table 3 saved.
+
+Cell 80
+Top pair: UNITED STATES->UNITED STATES = 3.0%
+P4 done.
+
+Cell 82
+Fig 4A Sankey saved to OUT_ALL.
+
+Cell 84
+Fig 4B saved.
+
+Cell 86
+Fig 4C arc map saved.
+
+Cell 87
+Fig 4C arc map glob saved.
+
+Cell 89
+Table 4 saved.
+
+Cell 91
+P5 done.
+
+Cell 93
+Fig 5A saved to OUT_ALL.
+
+Cell 95
+Fig 5B saved. Gini=0.723
+
+Cell 97
+{"model": "P5_document_quality_ordinal", "candidate_n": 1265, "complete_case_n": 1117, "outcome_counts": {"Sparse": 595, "Moderate": 380, "Rich": 82, "Opaque": 60}, "converged": true, "finite_uncertainty": true, "fitted_n": 1117, "warnings": [], "potential_separation_or_instability": false, "status": "estimable"}
+
+Cell 99
+Fig 5C saved.
+
+Cell 101
+Table 5a saved.
+
+Cell 102
+Table 5b saved.
+
+Cell 104
+P6 done.
+
+Cell 106
+            model  outcome               term    n  events  parameters  odds_ratio   ci_low  ci_high            p                                         method  max_abs_adjusted_score                                                                 formula
+          P6_PCCP Has_PCCP               Year 1258      60          13    1.957839 1.548150 2.574204 3.172809e-11 Firth with profile penalized-likelihood 95% CI            4.209032e-07 Has_PCCP ~ Year + C(Pathway) + C(Primary_Modality) + J4_Composite_Score
+          P6_PCCP Has_PCCP J4_Composite_Score 1258      60          13    1.071477 0.995366 1.154580 6.630026e-02 Firth with profile penalized-likelihood 95% CI            4.209032e-07 Has_PCCP ~ Year + C(Pathway) + C(Primary_Modality) + J4_Composite_Score
+P6_PCCP_2023_2026 Has_PCCP               Year  795      59           3    2.125701 1.586201 2.927756 9.532734e-08 Firth with profile penalized-likelihood 95% CI            8.392044e-08                                    Has_PCCP ~ Year + J4_Composite_Score
+P6_PCCP_2023_2026 Has_PCCP J4_Composite_Score  795      59           3    1.080974 1.006158 1.162926 3.333144e-02 Firth with profile penalized-likelihood 95% CI            8.392044e-08                                    Has_PCCP ~ Year + J4_Composite_Score
+
+Cell 108
+Table 6: 15 recalled ancestors.
+
+Cell 110
+Fig 6A saved.
+
+Cell 112
+Fig 6B saved.
+
+Cell 114
+Fig 6C saved.
+
+Cell 116
+P7 core done.
+
+Cell 118
+  Demographic reporting: 0.879
+  Scanner diversity: 0.704
+  Validation infrastructure: 0.805
+  Cross-border evidence: 0.919
+  Workforce equity : 0.723
+  Post-market surveillance: 0.952
+  Synthesis/generalizability-evidence deficit: 0.769
+
+Cell 120
+            Scenario Weights  Weighted deficit % Low transparency (scaled)
+        Equal(1/1/1)   1/1/1             11.53                67.4%
+    Geo-heavy(2/1/1)   2/1/1             15.39                64.7%
+   Demo-heavy(1/2/1)   1/2/1             15.58                66.4%
+Scanner-heavy(1/1/2)   1/1/2             15.14                64.5%
+     Geo+Demo(2/2/1)   2/2/1             19.44                68.1%
+
+Cell 122
+Counterfactual (N=1,141 devices since 2020):
+                Field  N since 2020  Currently missing Missing %  Would report under mandate
+Training demographics          1141               1089     95.4%                        1089
+         Training age          1141               1088     95.4%                        1088
+         Training sex          1141               1093     95.8%                        1093
+        Training race          1141               1128     98.9%                        1128
+              Val age          1141                660     57.8%                         660
+           E2 Val sex          1141                703     61.6%                         703
+             Val race          1141                980     85.9%                         980
+           E4 Val BMI          1141               1037     90.9%                        1037
+       Val prevalence          1141                823     72.1%                         823
+Scanner manufacturers          1141                615     53.9%                         615
+
+Cell 124
+Fig 7A saved.
+
+Cell 126
+Fig 7B (waterfall) saved.
+
+Cell 128
+Fig 7C saved.
+
+Cell 130
+Training-country HHI:   1306
+Validation-country HHI: 4081
+Manufacturer HHI:       2000
+
+Cell 131
+                 model                outcome term    n  events  parameters  odds_ratio   ci_low  ci_high            p                                                 method  max_abs_adjusted_score                                            formula
+ P7_J4_GET_above_high               Response Year 1262   411.0          12    1.421409 1.330766 1.522985 3.669279e-31         Firth with profile penalized-likelihood 95% CI            3.273898e-07 Response ~ Year + C(Pathway) + C(Primary_Modality)
+   P7_J4_GET_low_only               Response Year 1262    35.0          12    1.361337 1.131906 1.687017 5.333782e-04         Firth with profile penalized-likelihood 95% CI            9.649117e-07 Response ~ Year + C(Pathway) + C(Primary_Modality)
+P7_J4_GET_common_odds Ordered GET band Year 1262     NaN          13    1.425348 1.332953 1.524148 3.583463e-25 Pooled proportional odds, Wald 95% CI; diagnostic only                     NaN            Year + C(Pathway) + C(Primary_Modality)
+
+Cell 132
+         field    n  statistic       p                                            method  p_bonferroni
+  Training Age 1265 133.185833 0.04920 Monte Carlo conditional chi-square (19,999 draws)        0.3936
+  Training Sex 1265 138.135917 0.04930 Monte Carlo conditional chi-square (19,999 draws)        0.3944
+ Training Race 1265 126.326758 0.16995 Monte Carlo conditional chi-square (19,999 draws)        1.0000
+       Val Age 1265 116.179608 0.00005 Monte Carlo conditional chi-square (19,999 draws)        0.0004
+       Val Sex 1265 119.466694 0.00005 Monte Carlo conditional chi-square (19,999 draws)        0.0004
+      Val Race 1265 127.152424 0.00240 Monte Carlo conditional chi-square (19,999 draws)        0.0192
+       Val BMI 1265 250.233153 0.00005 Monte Carlo conditional chi-square (19,999 draws)        0.0004
+Val Prevalence 1265 168.166137 0.00005 Monte Carlo conditional chi-square (19,999 draws)        0.0004
+
+Cell 133
+Top-100 most recent devices:
+  Predicate age: mean=2.2 median=2.0 max=6 yrs
+  Chain depth:   mean=0.9 max=6 generations
+
+Cell 135
+Figure_1.png successfully created!
+Figure_2.png successfully created!
+Figure_3.png successfully created!
+Figure_4.png successfully created!
+Figure_5.png successfully created!
+Main figures saved in analysis/runs/release/main_exhibits
+
+Cell 136
+eFigure_1.png successfully created!
+eFigure_2.png successfully created!
+eFigure_3.png successfully created!
+Supplementary figures saved in analysis/runs/release/supplementary
+
+Cell 137
+cohort_n                                1265.000000
+score_withheld_n                           3.000000
+unresolved_eligibility_n                   0.000000
+training_demographics_reported_n          53.000000
+score_n                                 1262.000000
+J4_mean                                    3.472266
+low_transparency_n                              851.000000
+moderate_transparency_n                          376.000000
+high_transparency_n                                35.000000
+K1_ordered_n                            1117.000000
+site_threshold_known_n                   247.000000
+confirmed_min_four_sites_n               167.000000
+participant_count_n                      120.000000
+validation_country_known_n               381.000000
+training_country_known_n                 101.000000
+reviewed_manufacturer_count_n            510.000000
+J3_ge_3_n                                374.000000
+PCCP_authorized_n                         60.000000
+PCCP_indeterminate_n                       4.000000
+documented_applicable_recalls_n           50.000000
+recall_indeterminate_or_unreported_n     705.000000
+
+=== FDA 7-Pillar Audit - All analyses complete ===
+Cohort: 1,265 devices
+Supplementary: analysis/runs/release/supplementary
+Main figures:  analysis/runs/release/main_exhibits
+
+Figures generated:
+  Figure_1.png
+  Figure_2.png
+  Figure_3.png
+  Figure_4.png
+  Figure_5.png
+  eFigure_1.png
+  eFigure_2.png
+  eFigure_3.png

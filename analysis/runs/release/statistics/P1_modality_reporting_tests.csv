@@ -1,0 +1,9 @@
+field,n,statistic,p,method,p_bonferroni
+Training Age,1265,133.18583349346784,0.0492,"Monte Carlo conditional chi-square (19,999 draws)",0.3936
+Training Sex,1265,138.13591720985985,0.0493,"Monte Carlo conditional chi-square (19,999 draws)",0.3944
+Training Race,1265,126.32675760722537,0.16995,"Monte Carlo conditional chi-square (19,999 draws)",1.0
+Val Age,1265,116.17960798911659,5e-05,"Monte Carlo conditional chi-square (19,999 draws)",0.0004
+Val Sex,1265,119.46669352104016,5e-05,"Monte Carlo conditional chi-square (19,999 draws)",0.0004
+Val Race,1265,127.1524244597609,0.0024,"Monte Carlo conditional chi-square (19,999 draws)",0.0192
+Val BMI,1265,250.23315324205265,5e-05,"Monte Carlo conditional chi-square (19,999 draws)",0.0004
+Val Prevalence,1265,168.16613701713243,5e-05,"Monte Carlo conditional chi-square (19,999 draws)",0.0004

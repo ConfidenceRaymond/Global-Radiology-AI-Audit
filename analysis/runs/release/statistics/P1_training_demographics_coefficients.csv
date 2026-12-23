@@ -1,0 +1,21 @@
+fit,term,coefficient
+fit,Intercept,-3.8059564791540756
+fit,C(Modality_Clean)[T.MRI],0.6017862367981417
+fit,C(Modality_Clean)[T.Mammography],-0.15657588219667032
+fit,C(Modality_Clean)[T.Other],-0.12863040940727205
+fit,C(Modality_Clean)[T.PET/CT],0.8358153164281492
+fit,C(Modality_Clean)[T.Ultrasound],-0.26928372093671066
+fit,C(Modality_Clean)[T.X-ray],-0.20335004450347438
+fit,C(Body_Region_Clean)[T.Breast],0.9749204687081868
+fit,C(Body_Region_Clean)[T.Cardiovascular],-0.5371146903843659
+fit,C(Body_Region_Clean)[T.Chest/Thorax],-0.5095552254448358
+fit,C(Body_Region_Clean)[T.Dental/Oral],-1.3750947437874341
+fit,C(Body_Region_Clean)[T.Extremities],1.2270239699651033
+fit,C(Body_Region_Clean)[T.Head/Brain],-0.47935989251831246
+fit,C(Body_Region_Clean)[T.MSK/Spine],1.283419651223668
+fit,C(Body_Region_Clean)[T.Multi-region],-1.3177488659987262
+fit,C(Body_Region_Clean)[T.Other],-1.0933230959731342
+fit,C(Body_Region_Clean)[T.Other (multiple regions)],2.2018911277390494
+fit,C(Body_Region_Clean)[T.Other (pooled)],-0.27449096750924745
+fit,C(Body_Region_Clean)[T.Whole Body],-0.6693335653853809
+fit,Year,0.21461113659773942

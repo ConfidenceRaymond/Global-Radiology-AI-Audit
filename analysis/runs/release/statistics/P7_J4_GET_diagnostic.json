@@ -1,0 +1,14 @@
+{
+  "upper_threshold_zero_event_levels": {
+    "Pathway": [],
+    "Primary_Modality": [
+      "DBT",
+      "Multi-modality",
+      "Other"
+    ]
+  },
+  "proportional_odds_global_p": null,
+  "common_odds_reportable": false,
+  "interpretation": "Threshold-specific penalized fits were retained. The unpenalized proportionality diagnostic can separate in zero-event strata.",
+  "ordinal_converged": true
+}

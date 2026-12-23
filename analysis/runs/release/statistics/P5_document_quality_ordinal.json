@@ -1,0 +1,17 @@
+{
+  "model": "P5_document_quality_ordinal",
+  "candidate_n": 1265,
+  "complete_case_n": 1117,
+  "outcome_counts": {
+    "Sparse": 595,
+    "Moderate": 380,
+    "Rich": 82,
+    "Opaque": 60
+  },
+  "converged": true,
+  "finite_uncertainty": true,
+  "fitted_n": 1117,
+  "warnings": [],
+  "potential_separation_or_instability": false,
+  "status": "estimable"
+}

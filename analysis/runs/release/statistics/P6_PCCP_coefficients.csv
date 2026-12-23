@@ -1,0 +1,17 @@
+fit,term,coefficient
+fit,Intercept,-6.564952946433789
+fit,C(Pathway)[T.Other (pooled)],0.8149862718543704
+fit,C(Primary_Modality)[T.DBT],1.0682846777343693
+fit,C(Primary_Modality)[T.MRI],-0.1513641735556239
+fit,C(Primary_Modality)[T.Mammography],1.3338703423159444
+fit,C(Primary_Modality)[T.Multi-modality],0.5090518800017498
+fit,C(Primary_Modality)[T.Other],0.6343999102658305
+fit,C(Primary_Modality)[T.Other (pooled)],0.7659956744034544
+fit,C(Primary_Modality)[T.PET/CT],-0.5273379582704799
+fit,C(Primary_Modality)[T.Ultrasound],1.067682997622717
+fit,C(Primary_Modality)[T.X-ray],0.1537945702752519
+fit,Year,0.6718413300430255
+fit,J4_Composite_Score,0.06903794819243712
+2023_2026,Intercept,-6.585925231187517
+2023_2026,Year,0.7541018612725575
+2023_2026,J4_Composite_Score,0.07786261533991472

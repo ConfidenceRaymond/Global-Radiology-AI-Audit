@@ -1,0 +1,101 @@
+column,label,reference_n,used_as
+Modality_Clean,CT,360,CT
+Modality_Clean,MRI,249,MRI
+Modality_Clean,Ultrasound,241,Ultrasound
+Modality_Clean,Other,213,Other
+Modality_Clean,X-ray,137,X-ray
+Modality_Clean,Mammography,36,Mammography
+Modality_Clean,PET/CT,29,PET/CT
+Body_Region_Clean,Head/Brain,227,Head/Brain
+Body_Region_Clean,Cardiovascular,184,Cardiovascular
+Body_Region_Clean,Whole Body,168,Whole Body
+Body_Region_Clean,Chest/Thorax,118,Chest/Thorax
+Body_Region_Clean,Abdomen/Pelvis,96,Abdomen/Pelvis
+Body_Region_Clean,Breast,79,Breast
+Body_Region_Clean,MSK/Spine,78,MSK/Spine
+Body_Region_Clean,Other,50,Other
+Body_Region_Clean,Dental/Oral,44,Dental/Oral
+Body_Region_Clean,Extremities,29,Extremities
+Body_Region_Clean,Multi-region,21,Multi-region
+Body_Region_Clean,Other (multiple regions),20,Other (multiple regions)
+Body_Region_Clean,Multiple anatomical regions,15,Other (pooled)
+Body_Region_Clean,Whole body,14,Other (pooled)
+Body_Region_Clean,Brain,11,Other (pooled)
+Body_Region_Clean,Cardiac,6,Other (pooled)
+Body_Region_Clean,Multiple,5,Other (pooled)
+Body_Region_Clean,Musculoskeletal,5,Other (pooled)
+Body_Region_Clean,Dental,4,Other (pooled)
+Body_Region_Clean,Chest,3,Other (pooled)
+Body_Region_Clean,Other (multiple anatomical regions),2,Other (pooled)
+Body_Region_Clean,Genitourinary,2,Other (pooled)
+Body_Region_Clean,Head/brain,2,Other (pooled)
+Body_Region_Clean,Hand and wrist,2,Other (pooled)
+Body_Region_Clean,Other (general radiation therapy planning),2,Other (pooled)
+Body_Region_Clean,NR,2,Other (pooled)
+Body_Region_Clean,Other (general radiotherapy planning),2,Other (pooled)
+Body_Region_Clean,Lung,2,Other (pooled)
+Body_Region_Clean,Dental and maxillofacial,2,Other (pooled)
+Body_Region_Clean,Head and body,2,Other (pooled)
+Body_Region_Clean,Chest/lung,2,Other (pooled)
+Body_Region_Clean,Multiple regions,2,Other (pooled)
+Body_Region_Clean,Heart,2,Other (pooled)
+Body_Region_Clean,Other (obstetric),2,Other (pooled)
+Body_Region_Clean,Head/Dental,2,Other (pooled)
+Body_Region_Clean,Thyroid,1,Other (pooled)
+Body_Region_Clean,Obstetrics and gynecology,1,Other (pooled)
+Body_Region_Clean,Other (multiple fetal anatomical regions),1,Other (pooled)
+Body_Region_Clean,Other (head/neck and pelvis),1,Other (pooled)
+Body_Region_Clean,Other (cardiac and lung),1,Other (pooled)
+Body_Region_Clean,Other (obstetric/gynecologic),1,Other (pooled)
+Body_Region_Clean,Other (general projection radiography),1,Other (pooled)
+Body_Region_Clean,Other (multiregion),1,Other (pooled)
+Body_Region_Clean,Other (general radiotherapy and oncology planning),1,Other (pooled)
+Body_Region_Clean,Other (specify),1,Other (pooled)
+Body_Region_Clean,Lower extremity vascular,1,Other (pooled)
+Body_Region_Clean,Lower extremity musculoskeletal,1,Other (pooled)
+Body_Region_Clean,Lumbar spine / musculoskeletal,1,Other (pooled)
+Body_Region_Clean,Neurovascular,1,Other (pooled)
+Body_Region_Clean,"Head/neck, thorax, abdomen and pelvis",1,Other (pooled)
+Body_Region_Clean,Thoracic/lumbar spine and pelvis,1,Other (pooled)
+Body_Region_Clean,Breast and thyroid,1,Other (pooled)
+Body_Region_Clean,"Chest, abdomen and pelvis",1,Other (pooled)
+Body_Region_Clean,Head and neck,1,Other (pooled)
+Body_Region_Clean,Multiple regions; abdomen for validated AI,1,Other (pooled)
+Body_Region_Clean,Cardiac for verified AI,1,Other (pooled)
+Body_Region_Clean,Aorta and lower extremities,1,Other (pooled)
+Body_Region_Clean,"Spine, chest, pelvis, knee, hand/wrist",1,Other (pooled)
+Body_Region_Clean,Fetal cardiac,1,Other (pooled)
+Body_Region_Clean,Breast; thyroid,1,Other (pooled)
+Body_Region_Clean,Cardiac; fetal; abdominal,1,Other (pooled)
+Body_Region_Clean,Lumbar spine,1,Other (pooled)
+Body_Region_Clean,Spine / musculoskeletal,1,Other (pooled)
+Body_Region_Clean,Left atrial appendage,1,Other (pooled)
+Body_Region_Clean,Knee,1,Other (pooled)
+Body_Region_Clean,Breast and thyroid for Koios,1,Other (pooled)
+Body_Region_Clean,Heart and vascular access,1,Other (pooled)
+Body_Region_Clean,Coronary arteries,1,Other (pooled)
+Body_Region_Clean,Fetal anatomy,1,Other (pooled)
+Body_Region_Clean,"Shoulder, elbow, hand/wrist, knee and foot/ankle",1,Other (pooled)
+Body_Region_Clean,"Multiple regions; cardiac, obstetric and abdominal for validated AI",1,Other (pooled)
+Body_Region_Clean,Multiple regions; cardiac and lung for reevaluated AI,1,Other (pooled)
+Body_Region_Clean,"Multiple regions; cardiac, obstetric, abdominal",1,Other (pooled)
+Body_Region_Clean,Brain and whole body,1,Other (pooled)
+Body_Region_Clean,Spine,1,Other (pooled)
+Body_Region_Clean,"Liver, kidney, lungs and ribs",1,Other (pooled)
+Body_Region_Clean,Hip,1,Other (pooled)
+Body_Region_Clean,Abdomen,1,Other (pooled)
+Body_Region_Clean,Chest and Abdomen,1,Other (pooled)
+Body_Region_Clean,Liver,1,Other (pooled)
+Body_Region_Clean,Bone and lung,1,Other (pooled)
+Body_Region_Clean,Dental and craniomaxillofacial,1,Other (pooled)
+Body_Region_Clean,"Chest, abdomen and shoulder",1,Other (pooled)
+Body_Region_Clean,Pelvis and head and neck,1,Other (pooled)
+Body_Region_Clean,Obstetric,1,Other (pooled)
+Body_Region_Clean,Vascular,1,Other (pooled)
+Body_Region_Clean,Coronary for AI; multi-region PACS,1,Other (pooled)
+Body_Region_Clean,Multiple regions; PET/MR,1,Other (pooled)
+Body_Region_Clean,Pelvis for AI; all sites for EBRT,1,Other (pooled)
+Body_Region_Clean,"Renal AI, general diagnostic ultrasound",1,Other (pooled)
+Body_Region_Clean,"Chest, abdomen, pelvis",1,Other (pooled)
+Body_Region_Clean,Abdomen for tested AI; multi-region system,1,Other (pooled)
+Body_Region_Clean,"Abdomen, bladder, obstetric, pelvic floor, uterus and peripheral nerves",1,Other (pooled)

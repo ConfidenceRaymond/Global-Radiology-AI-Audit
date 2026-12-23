@@ -1,0 +1,2 @@
+model,outcome,term,n,events,parameters,odds_ratio,ci_low,ci_high,p,method,max_abs_adjusted_score,formula
+P1_training_demographics,Any_Demo_Reported,Year,1265,53,20,1.2393798537810252,1.0654705055062497,1.470861118954421,0.00422507422649259,Firth with profile penalized-likelihood 95% CI,8.320695998875749e-08,Any_Demo_Reported ~ Year + C(Modality_Clean) + C(Body_Region_Clean)

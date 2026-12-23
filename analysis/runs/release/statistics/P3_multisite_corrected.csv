@@ -1,0 +1,2 @@
+model,outcome,term,n,events,parameters,odds_ratio,ci_low,ci_high,p,method,max_abs_adjusted_score,formula
+P3_multisite,Multi_Site_Flag,Year,247,167,12,1.4520638954348504,1.2427008406603013,1.720729527521333,9.704927054474392e-07,Firth with profile penalized-likelihood 95% CI,1.4395690195456723e-07,Multi_Site_Flag ~ Year + C(Pathway) + C(Primary_Modality) + C(Primary_Body_Region)

@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Global Radiology AI Audit: code, data, figures and tables"
+abstract: >-
+  Code, data, figures and tables for two cross-sectional document audits: public
+  FDA authorization documents for 1,265 radiology AI submissions (decisions July 2001
+  to September 29, 2026) and 331 open radiology datasets (searches completed
+  December 14, 2026), with the Generalizability Evidence Transparency (GET) score
+  and a 0-25 dataset representativeness score.
+type: software
+authors:
+  - family-names: Raymond
+    given-names: Confidence
+    affiliation: "Department of Biomedical Engineering and Montreal Neurological Institute, McGill University"
+  - family-names: Gibeili
+    given-names: Anne-Gabrielle
+    affiliation: "Montreal Neurological Institute, McGill University; Mines Paris - PSL"
+  - family-names: Jones
+    given-names: Craig K.
+    affiliation: "Alberta Machine Intelligence Institute; University of Alberta"
+  - family-names: Dada
+    given-names: Michael O.
+    affiliation: "Federal University of Technology, Minna"
+  - family-names: Nour
+    given-names: Amal Saleh
+    affiliation: "Addis Ababa University"
+  - family-names: Dako
+    given-names: Farouk
+    affiliation: "University of Pennsylvania"
+  - family-names: Anazodo
+    given-names: Udunna C.
+    affiliation: "Department of Biomedical Engineering and Montreal Neurological Institute, McGill University"
+repository-code: "https://github.com/confidenceraymond/Global-Radiology-AI-Audit"
+url: "https://github.com/confidenceraymond/Global-Radiology-AI-Audit"
+keywords:
+  - radiology
+  - artificial intelligence
+  - FDA
+  - generalizability
+  - dataset representativeness
+  - reporting standards
+  - global health
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"

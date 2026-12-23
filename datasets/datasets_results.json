@@ -1,0 +1,55 @@
+{
+ "all": {
+  "n": 331,
+  "age": {
+   "Reported": 107,
+   "Omitted": 207,
+   "Removed": 17
+  },
+  "sex": {
+   "Reported": 96,
+   "Omitted": 219,
+   "Removed": 16
+  },
+  "race": {
+   "Reported": 24,
+   "Omitted": 299,
+   "Removed": 8
+  },
+  "scope": {
+   "Single-country": 250,
+   "Multi-national": 46,
+   "Not reported": 32,
+   "Unclassifiable": 3
+  },
+  "single_inst": 134,
+  "us": 83,
+  "china": 57,
+  "country_nr": 32,
+  "other_only": 145,
+  "no_named": 50,
+  "us_cn_both": 4,
+  "top_countries": {
+   "United States": 83,
+   "China": 57,
+   "Bangladesh": 21,
+   "Germany": 14,
+   "India": 14,
+   "Brazil": 10,
+   "Spain": 10,
+   "Canada": 8,
+   "France": 8,
+   "Netherlands": 8,
+   "Pakistan": 8,
+   "Turkey": 8
+  },
+  "hhi": 1087,
+  "n_countries": 50,
+  "vend_disc": 114,
+  "vend_multi": 55,
+  "vend_single": 55,
+  "vend_unrec": 221,
+  "acq": 82,
+  "bmi": 1
+ }
+}

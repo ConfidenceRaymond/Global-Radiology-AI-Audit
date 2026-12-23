@@ -1,0 +1,4 @@
+model,outcome,term,n,events,parameters,odds_ratio,ci_low,ci_high,p,method,max_abs_adjusted_score,formula
+P7_J4_GET_above_high,Response,Year,1262,411.0,12,1.4214085182428282,1.3307659586250817,1.5229854918749992,3.6692789860261515e-31,Firth with profile penalized-likelihood 95% CI,3.2738983790636667e-07,Response ~ Year + C(Pathway) + C(Primary_Modality)
+P7_J4_GET_low_only,Response,Year,1262,35.0,12,1.3613371898603142,1.1319057051113397,1.687017362095544,0.0005333782451715667,Firth with profile penalized-likelihood 95% CI,9.649117169718835e-07,Response ~ Year + C(Pathway) + C(Primary_Modality)
+P7_J4_GET_common_odds,Ordered GET band,Year,1262,,13,1.425348447435415,1.3329534724107681,1.5241478706171048,3.583463165133704e-25,"Pooled proportional odds, Wald 95% CI; diagnostic only",,Year + C(Pathway) + C(Primary_Modality)

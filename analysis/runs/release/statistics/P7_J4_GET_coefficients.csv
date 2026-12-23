@@ -1,0 +1,38 @@
+fit,term,coefficient
+above_high,Intercept,-1.696581108640354
+above_high,C(Pathway)[T.Other (pooled)],0.9833005496268702
+above_high,C(Primary_Modality)[T.DBT],-0.5523846245434999
+above_high,C(Primary_Modality)[T.MRI],-0.3433330240954026
+above_high,C(Primary_Modality)[T.Mammography],1.056469454824647
+above_high,C(Primary_Modality)[T.Multi-modality],-1.1333756672473485
+above_high,C(Primary_Modality)[T.Other],-1.5318307434561282
+above_high,C(Primary_Modality)[T.Other (pooled)],-0.6467986117610658
+above_high,C(Primary_Modality)[T.PET/CT],-0.437677832061972
+above_high,C(Primary_Modality)[T.Ultrasound],-0.06165673517265691
+above_high,C(Primary_Modality)[T.X-ray],-0.3076500759436375
+above_high,Year,0.35164829424680805
+low_only,Intercept,-4.416228689856541
+low_only,C(Pathway)[T.Other (pooled)],1.8984507797102785
+low_only,C(Primary_Modality)[T.DBT],-0.8616854130635224
+low_only,C(Primary_Modality)[T.MRI],0.07627868827524759
+low_only,C(Primary_Modality)[T.Mammography],0.3736434502027344
+low_only,C(Primary_Modality)[T.Multi-modality],-1.0200884724301784
+low_only,C(Primary_Modality)[T.Other],-0.39316903183595353
+low_only,C(Primary_Modality)[T.Other (pooled)],-0.9212891693516703
+low_only,C(Primary_Modality)[T.PET/CT],0.9194637031014218
+low_only,C(Primary_Modality)[T.Ultrasound],-0.5790523849668877
+low_only,C(Primary_Modality)[T.X-ray],-0.13659272250083404
+low_only,Year,0.30846744453454317
+common_odds,C(Pathway)[T.Other (pooled)],1.0418314561477247
+common_odds,C(Primary_Modality)[T.DBT],-0.6575584402103754
+common_odds,C(Primary_Modality)[T.MRI],-0.3293148550897142
+common_odds,C(Primary_Modality)[T.Mammography],0.9572575648725385
+common_odds,C(Primary_Modality)[T.Multi-modality],-1.2228573543785775
+common_odds,C(Primary_Modality)[T.Other],-1.7485362290100877
+common_odds,C(Primary_Modality)[T.Other (pooled)],-0.6849571644542388
+common_odds,C(Primary_Modality)[T.PET/CT],-0.3966455332184604
+common_odds,C(Primary_Modality)[T.Ultrasound],-0.10741662974331005
+common_odds,C(Primary_Modality)[T.X-ray],-0.30349385535909257
+common_odds,Year,0.3544163083454477
+common_odds,Low transparency/Moderate transparency,1.699903175485722
+common_odds,Moderate transparency/High transparency,1.0963762598326383

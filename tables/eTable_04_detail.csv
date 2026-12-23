@@ -1,0 +1,75 @@
+﻿Primary modality,N,kVp,Slice thickness,Kernel,Field strength,Multi-protocol
+2D radiography,1,0.0%,0.0%,0.0%,0.0%,0.0%
+2D/3D imaging,1,0.0%,0.0%,0.0%,0.0%,0.0%
+C-arm fluoroscopy,1,0.0%,0.0%,0.0%,0.0%,0.0%
+CBCT,8,0.0%,0.0%,0.0%,0.0%,0.0%
+CBCT and intraoral digital impression,1,0.0%,0.0%,0.0%,0.0%,0.0%
+CCTA,2,0.0%,0.0%,0.0%,0.0%,0.0%
+CR / DR radiography,1,0.0%,100.0%,0.0%,0.0%,0.0%
+CT,360,11.1%,34.7%,11.9%,0.0%,5.0%
+CT and MR,2,0.0%,100.0%,50.0%,0.0%,0.0%
+CT and MRI,5,0.0%,80.0%,20.0%,0.0%,0.0%
+CT and fluoroscopy,1,0.0%,0.0%,0.0%,0.0%,0.0%
+CT and synthetic CT,1,0.0%,100.0%,0.0%,0.0%,0.0%
+CT angiography,1,0.0%,100.0%,0.0%,0.0%,0.0%
+CT simulation,1,0.0%,100.0%,0.0%,0.0%,0.0%
+"CT, MRI",1,0.0%,100.0%,0.0%,0.0%,0.0%
+"CT, MRI, PET",1,0.0%,0.0%,0.0%,0.0%,0.0%
+"CT, sCT and CTA",1,0.0%,0.0%,0.0%,0.0%,0.0%
+CT/CTA,1,0.0%,0.0%,0.0%,0.0%,0.0%
+CT/MR,1,0.0%,0.0%,0.0%,0.0%,0.0%
+CT/MRI,4,0.0%,75.0%,25.0%,0.0%,0.0%
+CT/X-ray fluoroscopy,1,0.0%,0.0%,0.0%,0.0%,0.0%
+CT; MRI,1,0.0%,0.0%,0.0%,0.0%,0.0%
+CTA,3,0.0%,66.7%,0.0%,0.0%,0.0%
+CTA and MRA,1,0.0%,100.0%,100.0%,0.0%,0.0%
+CTA/MRI,1,0.0%,0.0%,0.0%,0.0%,0.0%
+CTA/mCTA,1,0.0%,100.0%,0.0%,0.0%,0.0%
+Chest radiography,1,0.0%,0.0%,0.0%,0.0%,0.0%
+DBT,20,0.0%,20.0%,15.0%,0.0%,5.0%
+DBT mammography,1,0.0%,0.0%,0.0%,0.0%,0.0%
+Dental radiography,1,0.0%,0.0%,0.0%,0.0%,0.0%
+FFDM/DBT,1,0.0%,0.0%,0.0%,0.0%,0.0%
+Fluoroscopy,17,5.9%,5.9%,0.0%,0.0%,5.9%
+Low-dose chest CT,1,0.0%,100.0%,0.0%,0.0%,0.0%
+MRI,249,0.0%,10.4%,4.0%,31.7%,6.4%
+MRI and PET,1,0.0%,100.0%,0.0%,0.0%,0.0%
+MRI for AI; integrated PET/MR,1,0.0%,0.0%,0.0%,0.0%,0.0%
+MRI/PET,1,0.0%,0.0%,0.0%,0.0%,0.0%
+Mammography,36,0.0%,16.7%,5.6%,0.0%,11.1%
+Mammography (FFDM/DBT),1,0.0%,0.0%,0.0%,0.0%,0.0%
+Mammography (digital breast tomosynthesis),1,0.0%,100.0%,0.0%,0.0%,0.0%
+Multi-modality,40,0.0%,15.0%,0.0%,0.0%,0.0%
+Multi-modality (CBCT and digital impressions),1,0.0%,0.0%,0.0%,0.0%,0.0%
+Multi-modality (CT and MRI),1,0.0%,0.0%,0.0%,0.0%,0.0%
+"Multi-modality (CT, C-arm CT, MRI)",1,0.0%,0.0%,0.0%,0.0%,0.0%
+"Multi-modality (CT, CBCT, MRI)",1,0.0%,0.0%,0.0%,0.0%,0.0%
+"Multi-modality (CT, MRI)",1,0.0%,0.0%,0.0%,0.0%,0.0%
+"Multi-modality (CT, PET, MRI)",2,0.0%,0.0%,0.0%,0.0%,0.0%
+"Multi-modality (CT, PET, PET/CT, MRI, CBCT)",2,0.0%,0.0%,0.0%,0.0%,0.0%
+Multi-modality (CT; MRI),1,0.0%,0.0%,0.0%,0.0%,0.0%
+Multi-modality (Mammography; DBT),1,0.0%,0.0%,0.0%,0.0%,0.0%
+NR,2,0.0%,0.0%,0.0%,0.0%,0.0%
+Noncontrast CT,1,0.0%,100.0%,0.0%,0.0%,0.0%
+"Nuclear medicine (planar, SPECT and PET)",1,0.0%,0.0%,0.0%,0.0%,0.0%
+Nuclear medicine and CT,1,0.0%,0.0%,0.0%,0.0%,0.0%
+Other,45,0.0%,2.2%,4.4%,0.0%,2.2%
+Other (PET),1,0.0%,0.0%,0.0%,0.0%,0.0%
+Other (intravascular OCT),1,0.0%,0.0%,0.0%,0.0%,0.0%
+PET,2,0.0%,0.0%,0.0%,0.0%,0.0%
+"PET, SPECT, CT and MRI",1,0.0%,100.0%,0.0%,0.0%,0.0%
+PET/CT,29,0.0%,13.8%,10.3%,0.0%,0.0%
+PET/CT and PET/MR,1,0.0%,0.0%,100.0%,0.0%,0.0%
+Photon-counting CT,1,0.0%,100.0%,100.0%,0.0%,0.0%
+Radiographic imaging,1,0.0%,0.0%,0.0%,0.0%,0.0%
+Radiography,3,0.0%,0.0%,0.0%,0.0%,0.0%
+Radiotherapy planning,1,0.0%,0.0%,0.0%,0.0%,0.0%
+SPECT,4,0.0%,0.0%,0.0%,0.0%,0.0%
+"SPECT/CT, SPECT for AI",1,0.0%,100.0%,0.0%,0.0%,0.0%
+TEE,1,0.0%,0.0%,0.0%,0.0%,0.0%
+Ultrasound,241,0.0%,1.2%,0.4%,0.0%,0.8%
+X-ray,137,2.9%,2.2%,0.7%,0.0%,2.2%
+X-ray and fluoroscopy,1,0.0%,0.0%,0.0%,0.0%,0.0%
+X-ray and ultrasound,1,0.0%,0.0%,0.0%,0.0%,0.0%
+X-ray angiography for AI; multimodal PACS,1,0.0%,0.0%,0.0%,0.0%,0.0%
+kV CBCT for AI; image-guided radiotherapy,1,0.0%,0.0%,0.0%,0.0%,0.0%
